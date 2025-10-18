@@ -9,7 +9,7 @@
 # Programsko inženjerstvo ak.god 2025./2026
 ## Sveučilište u Zagrebu
 ## Fakultet elektrotehnike i računarstva
-# Naziv projekta
+# Planinarko
 
 ##### Tim: <TG12.1>
 ##### 8YKtD
