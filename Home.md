@@ -1,10 +1,3 @@
-> Dobrodošli na Programsko-inzenjerstvo wiki!
->
-> U nastavku se nalazi predložak dokumentacije pisane u Wiki. 
->
-> Izmijenite predložak tako da odgovara vašim zadacima.
-> Napomen: Važno je da svi formalni elementi predloška ostanu prisutni. Time osiguravamo dosljednost u prezentaciji i ocjenjivanju svih timova, a ujedno i lakše praćenje napretka.
-> 
 
 # Programsko inženjerstvo ak.god 2025./2026
 ## Sveučilište u Zagrebu
@@ -12,9 +5,18 @@
 # Planinarko
 
 ##### Tim: <TG12.1>
-##### 8YKtD
+##### Naziv tima: 8YKtD
 
 ##### Nastavnik: Vlado Sruk
+
+##### Članovi tima:
+ - Vito Čuić: Voditelj tima, fullstack, dokumentacija
+ - Martin Golub: Frontend razvoj
+ - Antonio Zulim: Backend razvoj
+ - Tin Karalić: Backend razvoj
+ - Marko Dorčić: Baza podataka, backend razvoj
+ - Vinko Grančić: Fullstack razvoj
+ - Matheo Kesar: Frontend razvoj
 
 
 
