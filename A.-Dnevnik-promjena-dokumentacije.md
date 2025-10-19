@@ -1,8 +1,9 @@
 | Rev. | Opis promjene/dodatka | Autori  | Datum      |
 | ---- |:--------------------- |:------- |:---------- |
-|  0.1 | Napravljen predložak  |Martin Golub| 16.10.2025 |
-|  0.2 | Ispunjavanje početne stranice i opisa projektnog zadatka                      | Vito Čuić         | 18.10.2025           |
-|      |                       |         |            |
+| 0.1 | Napravljen predložak  |Martin Golub| 16.10.2025 |
+| 0.2 | Ispunjavanje početne stranice i opisa projektnog zadatka | Vito Čuić | 18.10.2025 |
+| 0.3 | Formatiranje teksta, brisanje sintaksnih grešaka | Martin Golub | 19.10.2025 |
+|  |  |  |  |
 
 
 > [!IMPORTANT]
