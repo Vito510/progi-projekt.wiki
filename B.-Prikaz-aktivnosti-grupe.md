@@ -1,21 +1,24 @@
-TO DO 
 
-#Dnevnik sastajanja
-_**Kontinuirano osvježavanje**_
+# Dnevnik sastajanja
 
-U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja/tjedni izvještaj aktivnosti prema predlošku.
-Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduženja s tjednih sastanaka.
+> [!IMPORTANT]
+> Kontinuirano osvježavanje
+> 
+> U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja/tjedni izvještaj aktivnosti prema predlošku.
+> Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduženja s tjednih sastanaka.
+
 1. sastanak
-* Datum: u ovom formatu: 18. listopada 2025.
-* Prisustvovali: V. Čuić, M. Golub, A. Zulim, T. Karalić, M. Dorčić, V. Grančić, M. Kesar
-* Teme sastanka:
-    * Uspostavljena Discord grupa svih članova
-    * Podjela zadataka i odgovornosti članova tima
-    * Popunjen README
-    * Početak izrade dokumentacije
-
+    * Datum: 18. listopada 2025.
+    * Prisustvovali: V. Čuić, M. Golub, A. Zulim, T. Karalić, M. Dorčić, V. Grančić, M. Kesar
+    * Teme sastanka:
+        * Uspostavljena Discord grupa svih članova
+        * Podjela zadataka i odgovornosti članova tima
+        * Popunjen README
+        * Početak izrade dokumentacije
 
 # Plan rada
+
+> [!IMPORTANT]
 > Tablični/Gantt/Kanban prikaz 
 > * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
 > * Uključuje akronime angažiranih članova tima
@@ -23,10 +26,10 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 
 # Tablica aktivnosti
 
-_**Kontinuirano osvježavanje**_
-
-Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
-aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu komponentu, možete oblikovati tablicu ili ispisati za svaku osobu.
+> [!IMPORTANT]
+> Kontinuirano osvježavanje
+> 
+> Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu komponentu, možete oblikovati tablicu ili ispisati za svaku osobu.
 
 * Upravljanje projektom
 * Opis projektnog zadatka
@@ -55,18 +58,21 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 * spajanje s bazom podataka
 * izrada prezentacije
 
-
 # Dijagram pregleda promjena 
 
-Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju
+> [!IMPORTANT]
+> Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju
 projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami
 za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom
 na stavku Contributors.
 
 # Kjučni izazovi i rješenja
 
-* Zaključno
-* Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
-* Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
+> [!IMPORTANT]
+> Zaključno
+>
+> Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
+> 
+>Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
 
 

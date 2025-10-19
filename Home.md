@@ -1,22 +1,21 @@
 
-# Programsko inženjerstvo ak.god 2025./2026
-## Sveučilište u Zagrebu
-## Fakultet elektrotehnike i računarstva
-# Planinarko
+### Programsko inženjerstvo ak.god 2025./2026
+### Sveučilište u Zagrebu
+### Fakultet elektrotehnike i računarstva
 
-##### Tim: <TG12.1>
-##### Naziv tima: 8YKtD
+# Projekt - Planinarko
 
-##### Nastavnik: Vlado Sruk
-
-##### Članovi tima:
- - Vito Čuić: Voditelj tima, fullstack, dokumentacija
- - Martin Golub: Frontend razvoj
- - Antonio Zulim: Backend razvoj
- - Tin Karalić: Backend razvoj
- - Marko Dorčić: Baza podataka, backend razvoj
- - Vinko Grančić: Fullstack razvoj
- - Matheo Kesar: Frontend razvoj
+- Tim: `TG12.1`
+- Naziv tima: 8YKtD
+- Nastavnik: Vlado Sruk
+- Članovi tima:
+    - Vito Čuić: Voditelj tima, Fullstack, Dokumentacija
+    - Martin Golub: Frontend
+    - Antonio Zulim: Backend
+    - Tin Karalić: Backend
+    - Marko Dorčić: Baza podataka, Backend
+    - Vinko Grančić: Fullstack
+    - Matheo Kesar: Frontend
 
 
 
