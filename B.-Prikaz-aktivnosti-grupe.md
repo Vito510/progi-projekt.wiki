@@ -5,7 +5,7 @@
 > Kontinuirano osvježavanje
 > 
 > U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja/tjedni izvještaj aktivnosti prema predlošku.
-> Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduženja s tjednih sastanaka.
+> Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka** i zaduženja s tjednih sastanaka.
 
 1. sastanak
     * Datum: 18. listopada 2025.
@@ -23,6 +23,11 @@
 > * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
 > * Uključuje akronime angažiranih članova tima
 > * TODO: primjer
+
+> [!NOTE]
+> Dokumentacija o Mermaid Kanban dijagramima: https://mermaid.js.org/syntax/kanban.html
+> 
+> Dokumentacija o Mermaid Ganntt dijagramima: https://mermaid.js.org/syntax/gantt.html
 
 ```mermaid
 kanban
