@@ -5,7 +5,8 @@
 | 0.3 | Formatiranje teksta, brisanje sintaksnih grešaka | Martin Golub | 19.10.2025 |
 | 0.4 | Ispunjeni funkcionalni zahtjevi | Martin Golub | 20.10.2025 |
 | 0.5 | Ispunjavanje opisa projektnog zadatka | Antonio Zulim | 21.10.2025 |
-| 0.6 | Plan rada | Martin Golub | 24.10.2025 |
+| 0.6 | Nadopunjavanje opisa projektnog zadatka | Vito Čuić | 21.10.2025 |
+| 0.7 | Plan rada | Martin Golub | 24.10.2025 |
 
 
 > [!IMPORTANT]
