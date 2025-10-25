@@ -8,13 +8,22 @@
 > Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka** i zaduženja s tjednih sastanaka.
 
 1. sastanak
-    * Datum: 18. listopada 2025.
-    * Prisustvovali: V. Čuić, M. Golub, A. Zulim, T. Karalić, M. Dorčić, V. Grančić, M. Kesar
-    * Teme sastanka:
-        * Uspostavljena Discord grupa svih članova
-        * Podjela zadataka i odgovornosti članova tima
-        * Popunjen README
-        * Početak izrade dokumentacije
+    - Datum: 18. listopada 2025.
+    - Prisustvovali: V. Čuić, M. Golub, A. Zulim, T. Karalić, M. Dorčić, V. Grančić, M. Kesar
+    - Teme sastanka:
+        - Uspostavljena Discord grupa svih članova
+        - Podjela zadataka i odgovornosti članova tima
+        - Popunjen README
+        - Početak izrade dokumentacije
+
+2. sastanak
+    - Datum: 25. listopada 2025.
+    - Prisustvovali: V. Čuić, M. Golub, M. Kesar
+    - Teme sastanka:
+        - Organizacija tima
+        - Popunjavanje nefunkcijskih zahtjeva
+        - Rasprava o implementaciji vanjskih usluga
+        - Popunjavanje dioničara
 
 # Plan rada
 
@@ -40,18 +49,19 @@ kanban
         Wiki 9. poglavlje
     Treba početi raditi
         Wiki 3. poglavlje @{priority: 'High'}
-        Posluživanje i rute
-        Front end dizajn @{priority: 'Very High'}
+        Backend posluživanje
+        React framework @{priority: 'Very High'}
+        Dizajn/layout stranica @{priority: 'Very High'}
         Baza podataka
         Login @{priority: 'Very High'}
         2D karta
     Trenutno se radi
-        Wiki 1. poglavlje @{priority: 'High'}
-        Wiki 2. poglavlje @{priority: 'High'}
         3D prikaz @{assigned: 'Golub'}
     Napravljeno
         Uspostava GitHub @{assigned: 'Čuić'}
         Uspostava Wiki @{assigned: 'Golub'}
+        Wiki 1. poglavlje @{assigned: 'Čuić, Zulim'}
+        Wiki 2. poglavlje @{assigned: 'Golub, Čuić, Kesar'}
 ```
 
 ```mermaid
@@ -79,7 +89,8 @@ gantt
         Rok predaje projekta i prezentacije                                                                     : vert, 21-01-2026, 0d
 
     section Sastanci
-        1. Sastanak                                                                                             : milestone, 18-10-2025, 0d
+        1. Sastanak : milestone, 18-10-2025, 0d
+        2. Sastanak : milestone, 25-10-2025, 0d
 ```
 
 # Tablica aktivnosti
@@ -130,8 +141,15 @@ gantt
         Završni ispiti                          : 02-02-2026, 14d
         Rok predaje prvi ciklus                 : vert, 14-11-2025, 0d
 
+    section Sastanci
+        1. Sastanak : milestone, 18-10-2025, 0d
+        2. Sastanak : milestone, 25-10-2025, 0d
+
     section Vito Čuić
+        Uspostavljanje GitHuba : 06-10-2025, 1d
+        Opis projekta : 18-10-2025, 1d
         Opis projekta : 21-10-2025, 1d
+        Nefunkcijski zahtjevi i dionici : 25-10-2025, 1d
 
     section Martin Golub
         Demo 3D prikaza : 01-10-2025, 5d
@@ -139,6 +157,7 @@ gantt
         Dohvat podataka o reljefu : 15-10-2025, 5d
         Funkcijski zahtjevi : 20-10-2025, 1d
         Plan rada : 24-10-2025, 1d
+        Nefunkcijski zahtjevi i dionici : 25-10-2025, 1d
 
     section Antonio Zulim
         Opis projekta : 21-10-2025, 1d
@@ -152,19 +171,30 @@ gantt
 
     section Matheo Kesar
         Opis projekta : 21-10-2025, 1d
+        Nefunkcijski zahtjevi i dionici : 25-10-2025, 1d
 ```
 
 - Vito Čuić
+    - Prvi sastanak `2h`
+    - Drugi sastanak `3h`
 - Martin Golub
     - Temeljni algoritam za 3D prikaz `8h`
     - Dohvat podataka o reljefu `5h`
+    - Prvi sastanak `2h`
     - Funkcionalni zahtjevi `3h`
     - Plan rada `3h`
+    - Drugi sastanak `3h`
 - Antonio Zulim
+    - Prvi sastanak `2h`
 - Tin Karalić
+    - Prvi sastanak `2h`
 - Marko Dorčić
+    - Prvi sastanak `2h`
 - Vinko Grančić
+    - Prvi sastanak `2h`
 - Matheo Kesar
+    - Prvi sastanak `2h`
+    - Drugi sastanak `3h`
 
 # Dijagram pregleda promjena 
 
