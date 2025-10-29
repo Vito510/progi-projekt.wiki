@@ -6,8 +6,9 @@
 | 0.4 | Ispunjeni funkcionalni zahtjevi | Martin Golub | 20.10.2025 |
 | 0.5 | Ispunjavanje opisa projektnog zadatka | Antonio Zulim | 21.10.2025 |
 | 0.6 | Nadopunjavanje opisa projektnog zadatka | Vito Čuić | 21.10.2025 |
-| 0.7 | Plan rada | Martin Golub | 24.10.2025 |
+| 0.7 | Ispunjavanje plana rada | Martin Golub | 24.10.2025 |
 | 0.8 | Nefunkcijski zahtjevi i dionici | Vito Čuić, Martin Golub, Matheo Kesar | 25.10.2025 |
+| 0.9 | Ažuriranje kanban dijagrama | Martin Golub | 29.10.2025 |
 
 
 > [!IMPORTANT]

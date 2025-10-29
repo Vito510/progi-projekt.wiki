@@ -41,7 +41,6 @@
 ```mermaid
 kanban
     Ne treba još početi   
-        Wiki 4. poglavlje
         Wiki 5. poglavlje
         Wiki 6. poglavlje
         Wiki 7. poglavlje
@@ -49,17 +48,17 @@ kanban
         Wiki 9. poglavlje
     Treba početi raditi
         Wiki 3. poglavlje @{priority: 'High'}
+        Wiki 4. poglavlje @{priority: 'High'}
         Backend posluživanje
-        React framework @{priority: 'Very High'}
-        Dizajn/layout stranica @{priority: 'Very High'}
+        Složiti React @{priority: 'Very High'}
         Baza podataka
         Login @{priority: 'Very High'}
         2D karta
     Trenutno se radi
         3D prikaz @{assigned: 'Golub'}
+        Dizajn/layout stranica @{assigned: 'Golub'}
     Napravljeno
-        Uspostava GitHub @{assigned: 'Čuić'}
-        Uspostava Wiki @{assigned: 'Golub'}
+        Uspostava Wiki i GitHub @{assigned: 'Golub, Čuić'}
         Wiki 1. poglavlje @{assigned: 'Čuić, Zulim'}
         Wiki 2. poglavlje @{assigned: 'Golub, Čuić, Kesar'}
 ```
@@ -154,7 +153,7 @@ gantt
     section Martin Golub
         Demo 3D prikaza : 01-10-2025, 5d
         Razvoj algoritma za 3D prikaz : 06-10-2025, 6d
-        Dohvat podataka o reljefu : 15-10-2025, 5d
+        Obrada podataka o reljefu : 15-10-2025, 5d
         Funkcijski zahtjevi : 20-10-2025, 1d
         Plan rada : 24-10-2025, 1d
         Nefunkcijski zahtjevi i dionici : 25-10-2025, 1d
@@ -179,7 +178,7 @@ gantt
     - Drugi sastanak `3h`
 - Martin Golub
     - Temeljni algoritam za 3D prikaz `8h`
-    - Dohvat podataka o reljefu `5h`
+    - Obrada podataka o reljefu `5h`
     - Prvi sastanak `2h`
     - Funkcionalni zahtjevi `3h`
     - Plan rada `3h`
