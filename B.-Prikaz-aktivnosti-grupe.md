@@ -47,7 +47,6 @@ kanban
         Wiki 8. poglavlje
         Wiki 9. poglavlje
     Treba početi raditi
-        Wiki 3. poglavlje @{priority: 'High'}
         Wiki 4. poglavlje @{priority: 'High'}
         Backend posluživanje
         Složiti React @{priority: 'Very High'}
@@ -55,6 +54,7 @@ kanban
         Login @{priority: 'Very High'}
         2D karta
     Trenutno se radi
+        Wiki 3. poglavlje @{priority: 'High'}
         3D prikaz @{assigned: 'Golub'}
         Dizajn/layout stranica @{assigned: 'Golub'}
     Napravljeno
@@ -149,6 +149,7 @@ gantt
         Opis projekta : 18-10-2025, 1d
         Opis projekta : 21-10-2025, 1d
         Nefunkcijski zahtjevi i dionici : 25-10-2025, 1d
+        UML dijagrami : 01-11-2025, 1d
 
     section Martin Golub
         Demo 3D prikaza : 01-10-2025, 5d
@@ -160,6 +161,7 @@ gantt
 
     section Antonio Zulim
         Opis projekta : 21-10-2025, 1d
+        UML dijagrami : 01-11-2025, 1d
 
     section Tin Karalić
         Opis projekta : 21-10-2025, 1d
@@ -176,6 +178,7 @@ gantt
 - Vito Čuić
     - Prvi sastanak `2h`
     - Drugi sastanak `3h`
+    - UML dijagrami `3h`
 - Martin Golub
     - Temeljni algoritam za 3D prikaz `8h`
     - Obrada podataka o reljefu `5h`
@@ -185,6 +188,8 @@ gantt
     - Drugi sastanak `3h`
 - Antonio Zulim
     - Prvi sastanak `2h`
+    - Opis projekta `2h`
+    - UML dijagrami `3h`
 - Tin Karalić
     - Prvi sastanak `2h`
 - Marko Dorčić

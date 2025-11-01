@@ -1,0 +1,62 @@
+@startuml
+left to right direction
+skinparam packageStyle rectangle
+actor "Opći korisnik" as A2
+actor "Neregistrirani korisnik" as A1
+actor "GoogleOAuth" as A3
+actor "Administator" as A4
+actor "Registirani korisnik" as A5
+rectangle "Planinarko" {
+  usecase "UC-01\nRegistracija" as UC01
+  usecase "UC-02\nPrijava" as UC02
+  usecase "UC-04\nAutorizacija" as UC04
+  usecase "UC-03\nOcijenjivanje rute" as UC03
+  usecase "UC-05\nKreiranje rute" as UC05
+  usecase "UC-07\nPregled javnih ruta" as UC07
+  usecase "UC-08\nUređivanje svih ruta" as UC08
+  usecase "UC-09\nPregled privatnih ruta" as UC09
+  usecase "UC-10\nPristup podatcima ruta" as UC10
+}
+actor "Baza"
+actor "Nextzen" as AN
+UC04 <-- "Baza"
+A1 --> UC01
+
+UC01 ..> UC04 : <<include>>
+UC02 ..> UC04 : <<include>>
+
+UC04 <-- A3
+
+
+A5 <|-- A4
+A2 <|-- A5
+A2 <|-- A1
+
+A2 --> UC05
+
+UC09 ..> UC10 : <<include>>
+UC07 ..> UC10 : <<include>>
+UC03 ..> UC10 : <<include>>
+UC05 ..> UC10 : <<include>>
+
+UC10 <-- "Baza"
+
+
+A5 --> UC03
+A5 --> UC02
+
+A2 --> UC07
+A4 --> UC08
+
+A2 --> UC09
+
+UC10 <-- AN
+
+@enduml
+
+    ' usecase "kreirat profil"
+    ' usecase "odabrati površinu na 2D karti"
+    ' usecase "vizualizirati 3D prikaz"
+    ' usecase "definirati put rute"
+    ' usecase "vidjeti statističke podatke rute"
+    ' usecase "vidjeti javne rute bez registracije"
