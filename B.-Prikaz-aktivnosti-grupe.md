@@ -173,6 +173,7 @@ gantt
     section Matheo Kesar
         Opis projekta : 21-10-2025, 1d
         Nefunkcijski zahtjevi i dionici : 25-10-2025, 1d
+        Obrasci uporabe: 02-11-2025, 1d
 ```
 
 - Vito Čuić
@@ -199,6 +200,7 @@ gantt
 - Matheo Kesar
     - Prvi sastanak `2h`
     - Drugi sastanak `3h`
+    - Obrasci uporabe `2h`
 
 # Dijagram pregleda promjena 
 

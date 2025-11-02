@@ -10,6 +10,7 @@
 | 0.8 | Nefunkcijski zahtjevi i dionici | Vito Čuić, Martin Golub, Matheo Kesar | 25.10.2025 |
 | 0.9 | Ažuriranje kanban dijagrama | Martin Golub | 29.10.2025 |
 | 0.10 | Izrada UML diagrama | Antonio Zulim, Vito Čuić | 01.11.2025 |
+| 0.11 | Izrada obrazaca uporabe | Matheo Kesar | 02.11.2025 |
 
 
 > [!IMPORTANT]
