@@ -48,7 +48,6 @@ kanban
         Wiki 9. poglavlje
     Treba početi raditi
         Wiki 4. poglavlje @{priority: 'High'}
-        Backend posluživanje
         Složiti React @{priority: 'Very High'}
         Baza podataka
         Login @{priority: 'Very High'}
@@ -57,6 +56,7 @@ kanban
         Wiki 3. poglavlje @{priority: 'High'}
         3D prikaz @{assigned: 'Golub'}
         Dizajn/layout stranica @{assigned: 'Golub'}
+        Backend posluživanje
     Napravljeno
         Uspostava Wiki i GitHub @{assigned: 'Golub, Čuić'}
         Wiki 1. poglavlje @{assigned: 'Čuić, Zulim'}
