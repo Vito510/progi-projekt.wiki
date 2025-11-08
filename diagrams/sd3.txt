@@ -1,0 +1,28 @@
+
+```mermaid
+zenuml
+    title Pregled staze
+    @Actor K as "Korisnik"
+    @VirtualMachine A as "Aplikacija"
+    @CloudStorage P as "Poslužitelj"
+    @CloudSQL B as "Baza podataka"
+    @CosmosDB N as "NextZen"
+
+    K->A."pregled staze" {
+        P."dohvat parametra staze" {
+            if ("korisnik nema prstupa pregledu staze") {
+                return "odbijen pristup"
+            } else {
+                " " = B."dohvat parametra staze"
+                return "parametri staze"
+            }
+        }
+        if ("odbijen pristup") {
+            return "odbijen pristup"
+        } else {
+            " " = N."dohvat podataka o reljefu"
+            "pokretanje 3D prikaza"
+            return "prikaz staze"
+        }
+    }
+```
