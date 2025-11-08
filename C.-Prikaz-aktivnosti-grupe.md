@@ -6,23 +6,87 @@
 > U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja/tjedni izvještaj aktivnosti prema predlošku.
 > Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka** i zaduženja s tjednih sastanaka.
 
-1. sastanak
-    - Datum: 18. listopada 2025.
-    - Prisustvovali: V. Čuić, M. Golub, A. Zulim, T. Karalić, M. Dorčić, V. Grančić, M. Kesar
-    - Teme sastanka:
-        - Uspostavljena Discord grupa svih članova
-        - Podjela zadataka i odgovornosti članova tima
-        - Popunjen README
-        - Početak izrade dokumentacije
+<details>
+<summary>1. Sastanak</summary>
 
-2. sastanak
-    - Datum: 25. listopada 2025.
-    - Prisustvovali: V. Čuić, M. Golub, M. Kesar
-    - Teme sastanka:
-        - Organizacija tima
-        - Popunjavanje nefunkcijskih zahtjeva
-        - Rasprava o implementaciji vanjskih usluga
-        - Popunjavanje dioničara
+- Datum: 18. listopada 2025.
+- Prisustvovali: V. Čuić, M. Golub, A. Zulim, T. Karalić, M. Dorčić, V. Grančić, M. Kesar
+- Teme sastanka:
+    - Uspostavljena Discord grupa svih članova
+    - Podjela zadataka i odgovornosti članova tima
+        - Vito Čuić: Voditelj tima, Fullstack, Dokumentacija
+        - Martin Golub: Frontend
+        - Antonio Zulim: Backend
+        - Tin Karalić: Backend
+        - Marko Dorčić: Baza podataka, Backend
+        - Vinko Grančić: Fullstack
+        - Matheo Kesar: Frontend
+    - Popunjen README
+    - Početak izrade dokumentacije
+</details>
+
+<details>
+<summary>2. Sastanak</summary>
+
+- Datum: 21. listpoada 2025.
+- Prisustvovali: V. Čuić, M. Golub, A. Zulim, M. Dorčić, M. Kesar
+- Teme sastanka: 
+    - Demonstracija prve funkcionalnosti među timom
+    - Definiranje tehnologija (framework, library)
+</details>
+
+<details>
+<summary>3. Sastanak</summary>
+
+- Datum: 25. listopada 2025.
+- Prisustvovali: V. Čuić, M. Golub, M. Kesar
+- Teme sastanka:
+    - Popunjavanje nefunkcijskih zahtjeva
+    - Rasprava o implementaciji vanjskih usluga
+    - Popunjavanje dioničara
+</details>
+
+<details>
+<summary>4. Sastanak</summary>
+
+- Datum: 2. studeni 2025.
+- Prisustvovali: V. Čuić, A. Zulim
+- Teme sastanka: 
+    - Istraživanje alata za izradu dijagrama
+    - Ispunjavanje obrazca uporabe
+</details>
+
+<details>
+<summary>5. Sastanak</summary>
+
+- Datum: 8. studeni 2025.
+- Prisustvovali: V. Čuić, M. Golub, A. Zulim, M. Dorčić,  V. Grančić, M. Kesar
+- Teme sastanka: 
+    - Provjeravanje specifikacija zahtjeva sustava
+    - Ispunjavanje 4. poglavlja
+    - Detaljnija organizacija tima za pvri rok
+        - **Vito Čuić**
+            - Programiranje: voditelj tima, fullstack, deployment
+            - Dokumentacija: opis projekta, obrasci uporabe, 4. poglavlje do organizacija aplikacije
+        - **Martin Golub**
+            - Programiranje: frontend, dizajn, 3D karta
+            - Dokumentacija: funkcijski zahtjevi, plan projekta, nefunkcijski zahtjevi, dioničari, sekvencijski dijagrami, dijagram razreda
+        - **Antonio Zulim**
+            - Programiranje: backend, rute
+            - Dokumentacija: opis projekta, obrasci uporabe, dijagram razreda
+        - **Tin Karalić**
+            - Programiranje: backend, backend login
+            - Dokumentacija: 
+        - **Marko Dorčić**
+            - Programiranje: backend, baza podataka
+            - Dokumentacija: baza podataka
+        - **Vinko Grančić**
+            - Programiranje: fullstack, frontend login
+            - Dokumentacija: 
+        - **Matheo Kesar**
+            - Programiranje: frontend, 2D karta, statistika rute
+            - Dokumentacija: obrasci uporabe, 4. poglavlje do organizacija aplikacije
+</details>
 
 # Plan rada
 
@@ -59,7 +123,6 @@ kanban
         Wiki 1. poglavlje @{assigned: 'Čuić, Zulim'}
         Wiki 2. poglavlje @{assigned: 'Golub, Čuić, Kesar'}
         Dizajn/stil stranica @{assigned: 'Golub'}
-        Pripremiti React @{assigned: 'Golub'}
 ```
 
 ```mermaid
@@ -187,33 +250,39 @@ gantt
 
 - **Vito Čuić**
     - Prvi sastanak `2h`
-    - Drugi sastanak `3h`
+    - Treći sastanak `2h`
     - UML dijagrami `3h`
+    - Peti sastanak `2h`
 - **Martin Golub**
     - Temeljni algoritam za 3D prikaz `8h`
     - Obrada podataka o reljefu `10h`
     - Prvi sastanak `2h`
     - Funkcionalni zahtjevi `3h`
     - Plan rada `3h`
-    - Drugi sastanak `3h`
+    - Treći sastanak `2h`
     - Dizajn i stil aplikacije `16h`
     - Implementacija React biblioteke `10h`
     - Integracija 3D prikaza u React `6h`
     - Sekvencijski dijagrami `4h`
+    - Peti sastanak `2h`
 - **Antonio Zulim**
     - Prvi sastanak `2h`
     - Opis projekta `2h`
     - UML dijagrami `3h`
+    - Peti sastanak `2h`
 - **Tin Karalić**
     - Prvi sastanak `2h`
 - **Marko Dorčić**
     - Prvi sastanak `2h`
+    - Peti sastanak `2h`
 - **Vinko Grančić**
     - Prvi sastanak `2h`
+    - Peti sastanak `2h`
 - **Matheo Kesar**
     - Prvi sastanak `2h`
-    - Drugi sastanak `3h`
+    - Treći sastanak `2h`
     - Obrasci uporabe `2h`
+    - Peti sastanak `2h`
 
 # Dijagram pregleda promjena 
 
