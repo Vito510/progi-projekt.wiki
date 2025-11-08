@@ -15,6 +15,7 @@ frame "uc: Planinarko - Kreiranje rute" {
   together{
     actor "Baza" as AB
     actor "Nextzen" as AN
+    actor "OpenStreetMap" as AM
   }
 
 
@@ -29,6 +30,7 @@ frame "uc: Planinarko - Kreiranje rute" {
   UC05.4 <-- AB
 
   UC09 <-- AN
+  UC05.1 <-- AM
 }
 
 @enduml

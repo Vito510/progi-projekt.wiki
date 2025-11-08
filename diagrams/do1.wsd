@@ -4,36 +4,40 @@ left to right direction
 frame "uc: Planinarko - cjelokupni pogled" {
   skinparam packageStyle rectangle
   actor "Opći korisnik" as A2
-  actor "Neregistrirani korisnik" as A1
+  together{
+    actor "Registirani korisnik" as A5
+    actor "Neregistrirani korisnik" as A1
+  }
   actor "Administator" as A4
-  actor "Registirani korisnik" as A5
   rectangle "Web aplikacija" {
     usecase "UC-01\nRegistracija" as UC01
     usecase "UC-02\nPrijava" as UC02
-    usecase "UC-04\nAutorizacija" as UC04
     usecase "UC-03\nOcjenjivanje rute" as UC03
+    usecase "UC-04\nAutorizacija" as UC04
     usecase "UC-05\nKreiranje rute" as UC05
     usecase "UC-06\nPregled privatnih ruta" as UC06
     usecase "UC-07\nPregled javnih ruta" as UC07
     usecase "UC-08\nUređivanje svih ruta" as UC08
     usecase "UC-09\n3D prikaz rute" as UC09
+    usecase "UC-10\nUpravljanje profilima" as UC10
   }
   together{
     actor "GoogleOAuth" as A3
+    actor "OpenStreetMap" as AM
+    actor "Nextzen" as AN
     actor "Baza" as AB
     note as N1 #FFCCCC
-      UC-03, UC-04, UC-05,
-      UC-06, UC-07 i UC-08
+      UC-01, UC-02, UC-03, UC-05,
+      UC-06, UC-07, UC-08 i UC-10
       su povezani s bazom podataka
     end note
-    actor "Nextzen" as AN
   }
   
   A1 --> UC01
 
   UC04 <-- A3
-  UC01 ..> UC04 : <<include>>
   UC02 ..> UC04 : <<include>>
+  UC01 ..> UC02 : <<include>>
 
   UC09 <-- AN
   UC05 ..> UC09 : <<include>>
@@ -41,11 +45,15 @@ frame "uc: Planinarko - cjelokupni pogled" {
   UC07 ..> UC09 : <<extends>>
   UC08 ..> UC09 : <<extends>>
 
+  UC05 <-- AM
+
+  ' nasljedivanje
   A5 <|-- A4
   A2 <|-- A5
   A2 <|-- A1
 
   A2 --> UC05
+  A2 --> UC10
 
   A5 --> UC03
   A5 --> UC02
@@ -54,6 +62,9 @@ frame "uc: Planinarko - cjelokupni pogled" {
   A4 --> UC08
 
   A5 --> UC06
+
+  ' hackovi za ljepsi dijagram
+  UC03 <-[hidden]- AM
 }
 
 @enduml
