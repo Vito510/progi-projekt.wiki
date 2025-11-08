@@ -1,35 +1,34 @@
-@startuml
+@startuml kreiranjeRuteDijagram
 left to right direction
-skinparam packageStyle rectangle
-actor "Opći korisnik" as A2
-actor "Neregistrirani korisnik" as A1
-actor "Registrirani korisnik" as A5
-rectangle "Kreiranje rute" {
-  usecase "UC-05.1\nBiranje površine na 2D karti" as UC05.1
-  usecase "UC-05.2\n3D Prikaz" as UC05.2
-  usecase "UC-05.3\nDefiniranje puta rute" as UC05.3
-  usecase "UC-05.4\nSpremanje ruta" as UC05.4
-  usecase "UC-10\nPristup podatcima ruta" as UC10
+
+frame "uc: Planinarko - Kreiranje rute" {
+  skinparam packageStyle rectangle
+  actor "Opći korisnik" as A2
+  actor "Neregistrirani korisnik" as A1
+  actor "Registrirani korisnik" as A5
+  rectangle "Web aplikacija" {
+    usecase "UC-05.1\nBiranje površine na 2D karti" as UC05.1
+    usecase "UC-09\n3D Prikaz" as UC09
+    usecase "UC-05.3\nDefiniranje puta rute" as UC05.3
+    usecase "UC-05.4\nSpremanje ruta" as UC05.4
+  }
+  together{
+    actor "Baza" as AB
+    actor "Nextzen" as AN
+  }
+
+
+  A2 <|-- A1
+  A2 <|-- A5
+
+  A2 --> UC05.1
+  A2 --> UC09
+  A2 --> UC05.3
+  A5 --> UC05.4
+
+  UC05.4 <-- AB
+
+  UC09 <-- AN
 }
-actor "Baza"
-actor "Nextzen" as AN
-
-
-A2 <|-- A1
-A2 <|-- A5
-
-
-A2 --> UC05.1
-A2 --> UC05.2
-A2 --> UC05.3
-A5 --> UC05.4
-
-UC05.2 ..> UC10 : <<include>>
-
-UC05.4 ..> UC10 : <<include>>
-
-UC10 <-- AN
-UC10 <-- "Baza"
-
 
 @enduml
