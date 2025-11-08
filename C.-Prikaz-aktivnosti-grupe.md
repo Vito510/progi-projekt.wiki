@@ -1,7 +1,6 @@
 
 # Dnevnik sastajanja
 
-> [!IMPORTANT]
 > Kontinuirano osvježavanje
 > 
 > U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja/tjedni izvještaj aktivnosti prema predlošku.
@@ -27,11 +26,9 @@
 
 # Plan rada
 
-> [!IMPORTANT]
 > Tablični/Gantt/Kanban prikaz 
 > * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
 > * Uključuje akronime angažiranih članova tima
-> * TODO: primjer
 
 > [!NOTE]
 > Dokumentacija o Mermaid Kanban dijagramima: https://mermaid.js.org/syntax/kanban.html
@@ -46,21 +43,23 @@ kanban
         Wiki 7. poglavlje
         Wiki 8. poglavlje
         Wiki 9. poglavlje
+        Stvaranje staza
+        Administrator uloga
     Treba početi raditi
-        Wiki 4. poglavlje @{priority: 'High'}
-        Složiti React @{priority: 'Very High'}
-        Baza podataka
-        Login @{priority: 'Very High'}
-        2D karta
+        Wiki 4. poglavlje @{priority: 'Very High'}
     Trenutno se radi
-        Wiki 3. poglavlje @{priority: 'High'}
-        3D prikaz @{assigned: 'Golub'}
-        Dizajn/layout stranica @{assigned: 'Golub'}
-        Backend posluživanje
+        Wiki 3. poglavlje @{priority: 'Very High', assigned: 'Čuić, Zulim, Golub'}
+        3D Karta @{assigned: 'Golub'}
+        Baza podataka @{assigned: 'Dorčić', priority: 'Very High'}
+        Login frontend @{assigned: 'Grančić', priority: 'Very High'}
+        Backend posluživanje @{assigned: 'Zulim', priority: 'Very High'}
+        2D Karta @{assigned: 'Kesar'}
     Napravljeno
         Uspostava Wiki i GitHub @{assigned: 'Golub, Čuić'}
         Wiki 1. poglavlje @{assigned: 'Čuić, Zulim'}
         Wiki 2. poglavlje @{assigned: 'Golub, Čuić, Kesar'}
+        Dizajn/stil stranica @{assigned: 'Golub'}
+        Pripremiti React @{assigned: 'Golub'}
 ```
 
 ```mermaid
@@ -90,17 +89,18 @@ gantt
     section Sastanci
         1. Sastanak : milestone, 18-10-2025, 0d
         2. Sastanak : milestone, 25-10-2025, 0d
+        3. Sastanak : milestone, 08-11-2025, 0d
 ```
 
 # Tablica aktivnosti
 
-> [!IMPORTANT]
 > Kontinuirano osvježavanje
 > 
 > Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu komponentu, možete oblikovati tablicu ili ispisati za svaku osobu.
 
-> [!IMPORTANT]
-> Primjer komponenti aktivnosti
+> <details>
+> <summary>Primjer komponenti aktivnosti</summary>
+> 
 > * Upravljanje projektom
 > * Opis projektnog zadatka
 > * Funkcionalni zahtjevi
@@ -127,6 +127,7 @@ gantt
 > * izrada baze podataka
 > * spajanje s bazom podataka
 > * izrada prezentacije
+> </details>
 
 ```mermaid
 gantt
@@ -138,11 +139,12 @@ gantt
         Početak semestra                        : milestone, 29-09-2025, 0d
         Međuispiti                              : 17-11-2025, 21d
         Završni ispiti                          : 02-02-2026, 14d
-        Rok predaje prvi ciklus                 : vert, 14-11-2025, 0d
+        Rok predaje prvi ciklus                 : vert, 11-11-2025, 0d
 
     section Sastanci
         1. Sastanak : milestone, 18-10-2025, 0d
         2. Sastanak : milestone, 25-10-2025, 0d
+        3. Sastanak : milestone, 08-11-2025, 0d
 
     section Vito Čuić
         Uspostavljanje GitHuba : 06-10-2025, 1d
@@ -158,10 +160,15 @@ gantt
         Funkcijski zahtjevi : 20-10-2025, 1d
         Plan rada : 24-10-2025, 1d
         Nefunkcijski zahtjevi i dionici : 25-10-2025, 1d
+        Dizajn stranica : 26-10-2025, 5d
+        Implementacija React biblioteke : 31-10-2025, 3d
+        Integracija 3D prikaza u React : 05-11-2025, 3d
+        Sekvencijski dijagrami : 08-11-2025, 1d
 
     section Antonio Zulim
         Opis projekta : 21-10-2025, 1d
         UML dijagrami : 01-11-2025, 1d
+        Osnovni backend API callovi i modeli : 06-11-2025, 1d
 
     section Tin Karalić
         Opis projekta : 21-10-2025, 1d
@@ -169,42 +176,47 @@ gantt
     section Marko Dorčić
 
     section Vinko Grančić
+        Dizajn login stranice : 04-11-2025, 1d
 
     section Matheo Kesar
         Opis projekta : 21-10-2025, 1d
         Nefunkcijski zahtjevi i dionici : 25-10-2025, 1d
         Obrasci uporabe: 02-11-2025, 1d
+        Osnovna implementacija 2D karte : 05-11-2025, 1d
 ```
 
-- Vito Čuić
+- **Vito Čuić**
     - Prvi sastanak `2h`
     - Drugi sastanak `3h`
     - UML dijagrami `3h`
-- Martin Golub
+- **Martin Golub**
     - Temeljni algoritam za 3D prikaz `8h`
-    - Obrada podataka o reljefu `5h`
+    - Obrada podataka o reljefu `10h`
     - Prvi sastanak `2h`
     - Funkcionalni zahtjevi `3h`
     - Plan rada `3h`
     - Drugi sastanak `3h`
-- Antonio Zulim
+    - Dizajn i stil aplikacije `16h`
+    - Implementacija React biblioteke `10h`
+    - Integracija 3D prikaza u React `6h`
+    - Sekvencijski dijagrami `4h`
+- **Antonio Zulim**
     - Prvi sastanak `2h`
     - Opis projekta `2h`
     - UML dijagrami `3h`
-- Tin Karalić
+- **Tin Karalić**
     - Prvi sastanak `2h`
-- Marko Dorčić
+- **Marko Dorčić**
     - Prvi sastanak `2h`
-- Vinko Grančić
+- **Vinko Grančić**
     - Prvi sastanak `2h`
-- Matheo Kesar
+- **Matheo Kesar**
     - Prvi sastanak `2h`
     - Drugi sastanak `3h`
     - Obrasci uporabe `2h`
 
 # Dijagram pregleda promjena 
 
-> [!IMPORTANT]
 > Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju
 projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami
 za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom
@@ -212,7 +224,6 @@ na stavku Contributors.
 
 # Kjučni izazovi i rješenja
 
-> [!IMPORTANT]
 > Zaključno
 >
 > Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
