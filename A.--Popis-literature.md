@@ -9,8 +9,9 @@ ed. McGraw-Hill, 2005.
 Engineering, Rutgers University, http://www.ece.rutgers.edu/˜marsic/books/SE
 5. The Unified Modeling Language, https://www.uml-diagrams.org/
 6. Astah Community, http://astah.net/editions/uml-new
-
-> [!IMPORTANT]
-> Kontinuirano osvježavanje
->
-> Popisati sve reference i literaturu koja je pomogla pri ostvarivanju projekta.
+7. Mermaid dijagrami, https://mermaid.js.org/intro/
+8. Mermaid editor, https://www.mermaidchart.com/play?utm_source=mermaid_live_editor
+9. Mapzen, https://www.mapzen.com/blog/elevation/
+10. WebGL2 dokumentacija, https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API
+11. WebGL2 podsjetnik, https://learnwebgl.brown37.net/12_shader_language/documents/webgl-reference-card-1_0.pdf
+12. Font Awesome Ikone, https://fontawesome.com/v4/examples/

@@ -11,9 +11,8 @@
 | 0.9 | Ažuriranje kanban dijagrama | Martin Golub | 29.10.2025 |
 | 0.10 | Izrada UML diagrama | Antonio Zulim, Vito Čuić | 01.11.2025 |
 | 0.11 | Izrada obrazaca uporabe | Matheo Kesar | 02.11.2025 |
+| 0.12 | Ažuriranje popisa literature | Martin Golub | 08.11.2025 |
 
-
-> [!IMPORTANT]
 > ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 > 
 > Evidencija promjena sadrži popis promjena izvršenih tijekom cijelo životnog trajanja predmeta evidencije (dokumentacije, projekta i sl.). Osnova svrha je praćenja napretka svake promjene na temelju njezina preispitivanja, odobrenja (ili odbijanja), provedbe, kao i zaključenja. Štoviše, dobar dnevnik promjena sadrži i datum promjene i njegov utjecaj na projekt u smislu rizika, vremena i troškova. Sve te promjene prenose se dionicima.  Štoviše, odbačene promjene također su uključene u povijest promjena.
