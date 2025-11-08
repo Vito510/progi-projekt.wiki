@@ -16,3 +16,4 @@
 | 0.12 | Popravljena dva dijagrama obrazca | Antonio Zulim | 07.11.2025 |
 | 0.13 | Ažuriranje popisa literature | Martin Golub | 08.11.2025 |
 | 0.14 | Preimenovanje i ažuriranje prikaza aktivnosti | Martin Golub | 08.11.2025 |
+| 0.15 | Sekvencijski dijagrami | Martin Golub | 08.11.2025 |
