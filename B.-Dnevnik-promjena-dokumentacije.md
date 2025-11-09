@@ -22,3 +22,4 @@
 | 0.19 | Pretvaranje sekvencijskih dijagrama u slike | Martin Golub | 08.11.2025 |
 | 0.20 | Dodan 3. UC dijagram, korekcije prva dva UC dijagrama | Antonio Zulim | 08.11.2025 |
 | 0.21 | Dijagram razreda za 3D prikaz karte | Martin Golub | 09.11.2025 |
+| 0.22 | Popunjavanje 4. poglavlja | Matheo Kesar, Vito Čuić | 09.11.2025 |

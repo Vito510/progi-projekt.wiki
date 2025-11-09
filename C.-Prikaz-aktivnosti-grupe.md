@@ -84,6 +84,16 @@
             - Dokumentacija: obrasci uporabe, 4. poglavlje do organizacija aplikacije
 </details>
 
+<summary>6. Sastanak</summary>
+
+- Datum: 9. studeni 2025.
+- Prisustvovali: M. Kesar, V. Čuić
+- Teme sastanka: 
+    - Ispunjavanje 4. poglavlja
+    - Prvi deployment
+</details>
+
+
 # Plan rada
 
 > [!NOTE]
@@ -224,7 +234,8 @@ gantt
     - Prvi sastanak `2h`
     - Treći sastanak `2h`
     - UML dijagrami `3h`
-    - Peti sastanak `3h`
+    - Peti sastanak `2h`
+    - Šesti sastanak `4h`
 - **Martin Golub**
     - Temeljni algoritam za 3D prikaz `8h`
     - Obrada podataka o reljefu `10h`
@@ -255,7 +266,8 @@ gantt
     - Prvi sastanak `2h`
     - Treći sastanak `2h`
     - Obrasci uporabe `2h`
-    - Peti sastanak `3h`
+    - Peti sastanak `2h`
+    - Šesti sastanak `4h`
 
 # Dijagram pregleda promjena 
 
