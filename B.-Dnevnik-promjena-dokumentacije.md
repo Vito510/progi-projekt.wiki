@@ -24,3 +24,4 @@
 | 0.21 | Dijagram razreda za 3D prikaz karte | Martin Golub | 09.11.2025 |
 | 0.22 | Popunjavanje 4. poglavlja | Matheo Kesar, Vito Čuić | 09.11.2025 |
 | 0.23 | Uređivanje informacija o bazi podataka | Marko Dorčić | 09.11.2025 |
+| 0.24 | Standardizacija jezika baze na engleski | Marko Dorčić | 10.11.2025 |
