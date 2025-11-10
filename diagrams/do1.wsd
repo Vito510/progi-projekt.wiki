@@ -12,13 +12,13 @@ frame "uc: Planinarko - cjelokupni pogled" {
   rectangle "Web aplikacija" {
     usecase "UC-01\nRegistracija" as UC01
     usecase "UC-02\nPrijava" as UC02
-    usecase "UC-03\nOcjenjivanje rute" as UC03
+    usecase "UC-03\nOcjenjivanje staze" as UC03
     usecase "UC-04\nAutorizacija" as UC04
-    usecase "UC-05\nKreiranje rute" as UC05
-    usecase "UC-06\nPregled privatnih ruta" as UC06
-    usecase "UC-07\nPregled javnih ruta" as UC07
-    usecase "UC-08\nUređivanje svih ruta" as UC08
-    usecase "UC-09\n3D prikaz rute" as UC09
+    usecase "UC-05\nKreiranje staze" as UC05
+    usecase "UC-06\nPregled privatnih staza" as UC06
+    usecase "UC-07\nPregled javnih staza" as UC07
+    usecase "UC-08\nUređivanje svih staza" as UC08
+    usecase "UC-09\n3D prikaz" as UC09
     usecase "UC-10\nUpravljanje profilima" as UC10
   }
   together{
@@ -72,6 +72,6 @@ frame "uc: Planinarko - cjelokupni pogled" {
     ' usecase "kreirat profil"
     ' usecase "odabrati površinu na 2D karti"
     ' usecase "vizualizirati 3D prikaz"
-    ' usecase "definirati put rute"
-    ' usecase "vidjeti statističke podatke rute"
-    ' usecase "vidjeti javne rute bez registracije"
+    ' usecase "definirati put staze"
+    ' usecase "vidjeti statističke podatke staze"
+    ' usecase "vidjeti javne staze bez registracije"
