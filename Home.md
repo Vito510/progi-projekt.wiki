@@ -9,13 +9,13 @@
 - Naziv tima: 8YKtD
 - Nastavnik: Vlado Sruk
 - Članovi tima:
-    - Vito Čuić: Voditelj tima, Fullstack, Dokumentacija
-    - Martin Golub: Frontend
-    - Antonio Zulim: Backend
-    - Tin Karalić: Backend
-    - Marko Dorčić: Baza podataka, Backend
-    - Vinko Grančić: Fullstack
-    - Matheo Kesar: Frontend
+    - Vito Čuić - Voditelj tima
+    - Martin Golub
+    - Antonio Zulim
+    - Tin Karalić
+    - Marko Dorčić
+    - Vinko Grančić
+    - Matheo Kesar
 
 
 
