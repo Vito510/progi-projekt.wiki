@@ -1,7 +1,7 @@
 
 # Dnevnik sastajanja
 
-<details>
+<details open>
 <summary>1. Sastanak</summary>
 
 - Datum: 18. listopada 2025.
@@ -20,7 +20,7 @@
     - Početak izrade dokumentacije
 </details>
 
-<details>
+<details open>
 <summary>2. Sastanak</summary>
 
 - Datum: 21. listpoada 2025.
@@ -31,7 +31,7 @@
     - Istraživanje tehnologija i dogovaranje implementacije (kakva će biti baza podataka...)
 </details>
 
-<details>
+<details open>
 <summary>3. Sastanak</summary>
 
 - Datum: 25. listopada 2025.
@@ -42,7 +42,7 @@
     - Popunjavanje dioničara
 </details>
 
-<details>
+<details open>
 <summary>4. Sastanak</summary>
 
 - Datum: 2. studeni 2025.
@@ -52,7 +52,7 @@
     - Ispunjavanje obrazca uporabe
 </details>
 
-<details>
+<details open>
 <summary>5. Sastanak</summary>
 
 - Datum: 8. studeni 2025.
@@ -84,6 +84,7 @@
             - Dokumentacija: obrasci uporabe, 4. poglavlje do organizacija aplikacije
 </details>
 
+<details open>
 <summary>6. Sastanak</summary>
 
 - Datum: 9. studeni 2025.
@@ -96,13 +97,24 @@
 
 # Plan rada
 
-> [!NOTE]
-> Dokumentacija o Mermaid Kanban dijagramima: https://mermaid.js.org/syntax/kanban.html
-> 
-> Dokumentacija o Mermaid Ganntt dijagramima: https://mermaid.js.org/syntax/gantt.html
-
 ```mermaid
 kanban
+    Napravljeno
+        Uspostava Wiki i GitHub @{assigned: 'Golub, Čuić'}
+        Wiki 1. poglavlje @{assigned: 'Čuić, Zulim'}
+        Wiki 2. poglavlje @{assigned: 'Golub, Čuić, Kesar'}
+        Dizajn/stil stranica @{assigned: 'Golub'}
+        3D Karta v1 @{assigned: 'Golub'}
+        2D Karta v1 @{assigned: 'Kesar'}
+        Obrada terrain data @{assigned: 'Golub'}
+        Login backend @{assigned: 'Grančić'}
+        Login frontend @{assigned: 'Grančić'}
+        Wiki 3. poglavlje @{assigned: 'Čuić, Zulim, Golub'}
+    Trenutno se radi
+        Wiki 4. poglavlje @{assigned: 'Zulim,Golub,Kesar,Čuić'}
+        Baza podataka v1 @{assigned: 'Dorčić'}
+        Backend posluživanje @{assigned: 'Zulim'}
+    Treba početi raditi
     Ne treba još početi   
         Wiki 5. poglavlje
         Wiki 6. poglavlje
@@ -113,22 +125,6 @@ kanban
         Crtanje staza
         Spremanje staza u bazu
         Uloga administratora
-    Treba početi raditi
-    Trenutno se radi
-        Wiki 3. poglavlje @{priority: 'Very High', assigned: 'Čuić, Zulim, Golub'}
-        Wiki 4. poglavlje @{priority: 'Very High', assigned: 'Zulim,Golub,Kesar,Čuić'}
-        Baza podataka v1 @{assigned: 'Dorčić', priority: 'Very High'}
-        Login frontend @{assigned: 'Grančić', priority: 'Very High'}
-        Backend posluživanje @{assigned: 'Zulim', priority: 'Very High'}
-        Login backend @{assigned: 'Grančić, Karalić', priority: 'Very High'}
-        Obrada terrain data @{assigned: 'Golub'}
-    Napravljeno
-        Uspostava Wiki i GitHub @{assigned: 'Golub, Čuić'}
-        Wiki 1. poglavlje @{assigned: 'Čuić, Zulim'}
-        Wiki 2. poglavlje @{assigned: 'Golub, Čuić, Kesar'}
-        Dizajn/stil stranica @{assigned: 'Golub'}
-        3D Karta v1 @{assigned: 'Golub'}
-        2D Karta v1 @{assigned: 'Kesar'}
 ```
 
 ```mermaid
@@ -161,7 +157,13 @@ gantt
         3. Sastanak : milestone, 25-10-2025, 0d
         4. Sastanak : milestone, 02-11-2025, 0d
         5. Sastanak : milestone, 08-11-2025, 0d
+        6. Sastanak : milestone, 09-11-2025, 0d
 ```
+
+> [!NOTE]
+> Dokumentacija o Mermaid Kanban dijagramima: https://mermaid.js.org/syntax/kanban.html
+> 
+> Dokumentacija o Mermaid Ganntt dijagramima: https://mermaid.js.org/syntax/gantt.html
 
 # Tablica aktivnosti
 
@@ -183,6 +185,7 @@ gantt
         3. Sastanak : milestone, 25-10-2025, 0d
         4. Sastanak : milestone, 02-11-2025, 0d
         5. Sastanak : milestone, 08-11-2025, 0d
+        6. Sastanak : milestone, 09-11-2025, 0d
 
     section Vito Čuić
         Uspostavljanje GitHuba : 06-10-2025, 1d
@@ -191,6 +194,7 @@ gantt
         Nefunkcijski zahtjevi i dionici : 25-10-2025, 1d
         UML dijagrami : 01-11-2025, 1d
         Opis arhitekture : 10-11-2025, 1d
+        Deployment : 09-11-2025, 2d
 
     section Martin Golub
         Demo 3D prikaza : 01-10-2025, 5d
@@ -209,17 +213,17 @@ gantt
         Opis projekta : 21-10-2025, 1d
         UML dijagrami : 01-11-2025, 1d
         Osnovni backend API callovi i modeli : 06-11-2025, 2d
-        Obrasci uprabe : 09-11-2025, 1d
-        Dijagram razreda za backend : 10-11-2025, 1d
+        Obrasci uprabe : 09-11-2025, 2d
 
     section Tin Karalić
         Opis projekta : 21-10-2025, 1d
 
     section Marko Dorčić
         Baza podataka : 09-11-2025, 1d
+        Baza podataka (dokumentacija) : 10-11-2025, 1d
 
     section Vinko Grančić
-        Dizajn login stranice : 04-11-2025, 1d
+        Login stranica : 04-11-2025, 1d
         Login backend i frontend : 07-11-2025, 4d
 
     section Matheo Kesar
