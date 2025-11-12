@@ -97,6 +97,12 @@
 
 # Plan rada
 
+<details open>
+<summary>
+
+## Kanban dijagram
+</summary>
+
 ```mermaid
 kanban
     Napravljeno
@@ -107,13 +113,13 @@ kanban
         3D Karta v1 @{assigned: 'Golub'}
         2D Karta v1 @{assigned: 'Kesar'}
         Obrada terrain data @{assigned: 'Golub'}
-        Login backend @{assigned: 'Grančić'}
+        Login backend @{assigned: 'Grančić, Zulim'}
         Login frontend @{assigned: 'Grančić'}
         Wiki 3. poglavlje @{assigned: 'Čuić, Zulim, Golub'}
     Trenutno se radi
         Wiki 4. poglavlje @{assigned: 'Zulim,Golub,Kesar,Čuić'}
         Baza podataka v1 @{assigned: 'Dorčić'}
-        Backend posluživanje @{assigned: 'Zulim'}
+        Deployment @{assigned: 'Čuić'}
     Treba početi raditi
     Ne treba još početi   
         Wiki 5. poglavlje
@@ -121,19 +127,26 @@ kanban
         Wiki 7. poglavlje
         Wiki 8. poglavlje
         Wiki 9. poglavlje
-        Renderanje staza
-        Crtanje staza
+        Renderanje staza @{assigned: 'Golub'}
+        Crtanje staza @{assigned: 'Golub'}
         Spremanje staza u bazu
         Uloga administratora
 ```
+</details>
+
+
+<details open>
+<summary>
+
+## Gantt dijagram rasporeda
+</summary>
 
 ```mermaid
 gantt
-    title Raspored 
     dateFormat DD-MM-YYYY
 
     section Tjedni Raspored
-        Rok predaje prvi ciklus                                                                                 : vert, 11-11-2025, 0d
+        Rok predaje prvi ciklus                                                                                 : vert, 14-11-2025, 0d
         Formiranje timova, zadavanje zadataka. Osmišljavanje vlastitog zadatka                                  : t1, 29-09-2025, 7d
         Proučavanje zadatka, uspostava GitHuba i Wiki                                                           : t2, after t1, 7d
         Razrada specifikacije programske potpore                                                                : t3, after t2, 7d
@@ -158,7 +171,13 @@ gantt
         4. Sastanak : milestone, 02-11-2025, 0d
         5. Sastanak : milestone, 08-11-2025, 0d
         6. Sastanak : milestone, 09-11-2025, 0d
+
+    section Labosi
+        1. Labos : milestone, 07-10-2025, 0d 
+        2. Labos : milestone, 21-10-2025, 0d 
+        3. Labos : milestone, 11-11-2025, 0d 
 ```
+</details>
 
 > [!NOTE]
 > Dokumentacija o Mermaid Kanban dijagramima: https://mermaid.js.org/syntax/kanban.html
@@ -167,17 +186,24 @@ gantt
 
 # Tablica aktivnosti
 
+
+<details open>
+<summary>
+
+## Gantt dijagram aktivnosti grupe
+</summary>
+
 ```mermaid
 gantt
-    title Aktivnost
+    title Dijagram aktivnosti
     dateFormat DD-MM-YYYY
 
     section Raspored
-        Rok predaje projekta i prezentacije     : vert, 21-01-2026, 0d
+        Rok predaje prvi ciklus                 : vert, 14-11-2025, 0d
         Početak semestra                        : milestone, 29-09-2025, 0d
         Međuispiti                              : 17-11-2025, 21d
         Završni ispiti                          : 02-02-2026, 14d
-        Rok predaje prvi ciklus                 : vert, 11-11-2025, 0d
+        Rok predaje projekta i prezentacije     : vert, 21-01-2026, 0d
 
     section Sastanci
         1. Sastanak : milestone, 18-10-2025, 0d
@@ -216,7 +242,6 @@ gantt
         Obrasci uprabe : 09-11-2025, 2d
 
     section Tin Karalić
-        Opis projekta : 21-10-2025, 1d
 
     section Marko Dorčić
         Baza podataka : 09-11-2025, 1d
@@ -233,18 +258,363 @@ gantt
         Implementacija 2D karte : 05-11-2025, 4d
         Opis arhitekture : 10-11-2025, 1d
 ```
+</details>
+
+
+<details open>
+<summary>
+
+## Podijela uloga
+</summary>
+
+<table>
+    <caption>Podijela po dokumentaciji</caption>
+    <tr>
+        <th>Poglavlje</th>
+        <th>Podnaslov</th>
+        <th>Rok</th>
+        <th>Zaduženi</th>
+        <th>Status</th>
+    </tr>
+    <tr>
+        <td rowspan=6>1. Opis projektnog zadataka</td>
+        <td>Uvod</td>
+        <td rowspan=6><code>19.10.2025.</code></td>
+        <td>Čuić, Zulim</td>
+        <td><kbd>Dovršeno</kbd></td>
+    </tr>
+    <tr>
+        <td>Potencijalna korist projekta</td>
+        <td>Čuić, Zulim</td>
+        <td><kbd>Dovršeno</kbd></td>
+    </tr>
+    <tr>
+        <td>Postojeća slična rješenja i usporedba</td>
+        <td>Čuić, Zulim</td>
+        <td><kbd>Dovršeno</kbd></td>
+    </tr>
+    <tr>
+        <td>Skup korisnika</td>
+        <td>Čuić, Zulim</td>
+        <td><kbd>Dovršeno</kbd></td>
+    </tr>
+    <tr>
+        <td>Mogućnost prilagodbe rješenja</td>
+        <td>Čuić, Zulim</td>
+        <td><kbd>Dovršeno</kbd></td>
+    </tr>
+    <tr>
+        <td>Moguće nadogradnje projektnog zadatka</td>
+        <td>Čuić, Zulim</td>
+        <td><kbd>Dovršeno</kbd></td>
+    </tr>
+    <tr>
+        <td rowspan=4>2. Analiza zahtjeva</td>
+        <td>Funkcionalni zahtjevi</td>
+        <td rowspan=4><code>26.10.2025.</code></td>
+        <td>Golub</td>
+        <td><kbd>Dovršeno</kbd></td>
+    </tr>
+    <tr>
+        <td>Nefunkcionalni zahtjevi</td>
+        <td>Golub</td>
+        <td><kbd>Dovršeno</kbd></td>
+    </tr>
+    <tr>
+        <td>Dionici</td>
+        <td>Golub</td>
+        <td><kbd>Dovršeno</kbd></td>
+    </tr>
+    <tr>
+        <td>Aktori i njihovi funkcionalni zahtjevi</td>
+        <td>Golub</td>
+        <td><kbd>Dovršeno</kbd></td>
+    </tr>
+    <tr>
+        <td rowspan=4>3. Specifikacija zahtjeva sustava</td>
+        <td>Tablica obrazca uporabe</td>
+        <td rowspan=4><code>2.11.2025.</code></td>
+        <td>Zulim, Golub</td>
+        <td><kbd>Dovršeno</kbd></td>
+    </tr>
+    <tr>
+        <td>Dijagram obrazca uporabe</td>
+        <td>Zulim, Čuić</td>
+        <td><kbd>Dovršeno</kbd></td>
+    </tr>
+    <tr>
+        <td>Opis dijagrama obrazca uporabe</td>
+        <td>Kesar, Zulim</td>
+        <td><kbd>Dovršeno</kbd></td>
+    </tr>
+    <tr>
+        <td>Sekvencijski dijagrami</td>
+        <td>Golub</td>
+        <td><kbd>Dovršeno</kbd></td>
+    </tr>
+    <tr>
+        <td rowspan=4>4. Arhitektura i dizajn sustava</td>
+        <td>Arhitektura sustava</td>
+        <td rowspan=4><code>9.11.2025.</code></td>
+        <td>Čuić, Kesar</td>
+        <td><kbd>Nedovršeno</kbd></td>
+    </tr>
+    <tr>
+        <td>Baza podataka</td>
+        <td>Dorčić</td>
+        <td><kbd>Dovršeno</kbd></td>
+    </tr>
+    <tr>
+        <td>Dijagram razreda</td>
+        <td>Zulim, Golub</td>
+        <td><kbd>Nedovršeno</kbd></td>
+    </tr>
+    <tr>
+        <td>Dinamičko ponašanje aplikacije</td>
+        <td></td>
+        <td><kbd>Nije početo</kbd></td>
+    </tr>
+    <tr>
+        <td rowspan=2>5. Arhitektura komponenata i razmještaja</td>
+        <td>Dijagram komponenata</td>
+        <td rowspan=2><code>14.12.2025.</code></td>
+        <td></td>
+        <td><kbd>Nije početo</kbd></td>
+    </tr>
+    <tr>
+        <td>Dijagram razmještaja</td>
+        <td></td>
+        <td><kbd>Nije početo</kbd></td>
+    </tr>
+    <tr>
+        <td rowspan=2>6. Ispitivanje programskog rješenja</td>
+        <td>Ispitivanje komponenti</td>
+        <td rowspan=2><code>21.12.2025.</code></td>
+        <td></td>
+        <td><kbd>Nije početo</kbd></td>
+    </tr>
+    <tr>
+        <td>Ispitivanje sustava</td>
+        <td></td>
+        <td><kbd>Nije početo</kbd></td>
+    </tr>
+    <tr>
+        <td>7. Tehnologije za implementaciju aplikacije</td>
+        <td>Korištene tehnologije i alati</td>
+        <td><code>11.1.2025.</code></td>
+        <td></td>
+        <td><kbd>Nije početo</kbd></td>
+    </tr>
+    <tr>
+        <td>8. Upute za puštanje u pogon</td>
+        <td>Opis pristupa aplikciji na javnom poslužitelju</td>
+        <td><code>18.1.2025.</code></td>
+        <td></td>
+        <td><kbd>Nije početo</kbd></td>
+    </tr>
+    <tr>
+        <td>9. Zaključak i budući rad</td>
+        <td>-</td>
+        <td><code>25.1.2025.</code></td>
+        <td></td>
+        <td><kbd>Nije početo</kbd></td>
+    </tr>
+    <tr>
+        <td rowspan=5>Prikaz aktivnosti grupe</td>
+        <td>Dnevnik sastajanja</td>
+        <td rowspan=5><code>25.1.2025.</code></td>
+        <td>Golub</td>
+        <td><kbd>Kontinuirano</kbd></td>
+    </tr>
+    <tr>
+        <td>Plan rada</td>
+        <td>Golub</td>
+        <td><kbd>Kontinuirano</kbd></td>
+    </tr>
+    <tr>
+        <td>Tablica aktivnosti</td>
+        <td>Golub</td>
+        <td><kbd>Kontinuirano</kbd></td>
+    </tr>
+    <tr>
+        <td>Dijagram pregleda promjena</td>
+        <td></td>
+        <td><kbd>Nije početo</kbd></td>
+    </tr>
+    <tr>
+        <td>Ključni izazovi i rješenja</td>
+        <td></td>
+        <td><kbd>Nije početo</kbd></td>
+    </tr>
+</table>
+
+
+
+<table>
+    <caption>Podijela po implementaciji</caption>
+    <tr>
+        <th>Sustav</th>
+        <th>Komponenta</th>
+        <th>Rok</th>
+        <th>Zaduženi</th>
+        <th>Status</th>
+    </tr>
+    <tr>
+        <td rowspan=2>Dizajn</td>
+        <td>Stil aplikacije</td>
+        <td rowspan=2><code>14.11.2025.</code></td>
+        <td>Golub</td>
+        <td><kbd>Dovršeno</kbd></td>
+    </tr>
+    <tr>
+        <td>Raspored stranica</td>
+        <td>Golub</td>
+        <td><kbd>Dovršeno</kbd></td>
+    </tr>
+    <tr>
+        <td rowspan=8>Karte</td>
+        <td>2D karta</td>
+        <td rowspan=5><code>14.11.2025.</code></td>
+        <td>Kesar</td>
+        <td><kbd>Dovršeno</kbd></td>
+    </tr>
+    <tr>
+        <td>Selekcija površine</td>
+        <td>Kesar</td>
+        <td><kbd>Dovršeno</kbd></td>
+    </tr>
+    <tr>
+        <td>Dohvat podatka o reljefu</td>
+        <td>Golub</td>
+        <td><kbd>Dovršeno</kbd></td>
+    </tr>
+    <tr>
+        <td>Obrada podataka o reljefu</td>
+        <td>Golub</td>
+        <td><kbd>Dovršeno</kbd></td>
+    </tr>
+    <tr>
+        <td>3D karta reljef</td>
+        <td>Golub</td>
+        <td><kbd>Dovršeno</kbd></td>
+    </tr>
+    <tr>
+        <td>3D karta staza</td>
+        <td rowspan=3><code>21.1.2025.</code></td>
+        <td>Golub</td>
+        <td><kbd>Nije početo</kbd></td>
+    </tr>
+    <tr>
+        <td>Crtanje staza</td>
+        <td>Golub</td>
+        <td><kbd>Nije početo</kbd></td>
+    </tr>
+    <tr>
+        <td>Statistike staze</td>
+        <td>Kesar</td>
+        <td><kbd>Nije početo</kbd></td>
+    </tr>
+    <tr>
+        <td rowspan=7>Profil</td>
+        <td>Login sa Google</td>
+        <td rowspan=4><code>14.11.2025.</code></td>
+        <td>Grančić, Čuić, Zulim</td>
+        <td><kbd>Nedovršeno</kbd></td>
+    </tr>
+    <tr>
+        <td>Fetchanje podatka o korisniku</td>
+        <td>Grančić</td>
+        <td><kbd>Nedovršeno</kbd></td>
+    </tr>
+    <tr>
+        <td>Registracija korisnika</td>
+        <td>Grančić</td>
+        <td><kbd>Nedovršeno</kbd></td>
+    </tr>
+    <tr>
+        <td>Spremanje korisnika u bazu</td>
+        <td>Zulim</td>
+        <td><kbd>Nedovršeno</kbd></td>
+    </tr>
+    <tr>
+        <td>Uređivanje profila</td>
+        <td rowspan=3><code>25.1.2025.</code></td>
+        <td></td>
+        <td><kbd>Nije početo</kbd></td>
+    </tr>
+    <tr>
+        <td>Brisanje profila</td>
+        <td></td>
+        <td><kbd>Nije početo</kbd></td>
+    </tr>
+    <tr>
+        <td>Admin uloga</td>
+        <td></td>
+        <td><kbd>Nije početo</kbd></td>
+    </tr>
+    <tr>
+        <td rowspan=5>Upravljanje</td>
+        <td>Baza podataka</td>
+        <td rowspan=1><code>14.11.2025.</code></td>
+        <td>Dorčić</td>
+        <td><kbd>Nedovršeno</kbd></td>
+    </tr>
+    <tr>
+        <td>Spremanje staze</td>
+        <td rowspan=4><code>14.11.2025.</code></td>
+        <td></td>
+        <td><kbd>Nije početo</kbd></td>
+    </tr>
+    <tr>
+        <td>Učitavanje staza</td>
+        <td></td>
+        <td><kbd>Nije početo</kbd></td>
+    </tr>
+    <tr>
+        <td>Zvjezdice</td>
+        <td></td>
+        <td><kbd>Nije početo</kbd></td>
+    </tr>
+    <tr>
+        <td>Učitavanje staza</td>
+        <td></td>
+        <td><kbd>Nije početo</kbd></td>
+    </tr>
+    <tr>
+        <td rowspan=2>Deployment</td>
+        <td>Pripremiti deployment</td>
+        <td rowspan=2><code>14.11.2025.</code></td>
+        <td>Čuić</td>
+        <td><kbd>Dovršeno</kbd></td>
+    </tr>
+    <tr>
+        <td>Automatski deployment s maina</td>
+        <td>Čuić</td>
+        <td><kbd>Nedovršeno</kbd></td>
+    </tr>
+</table>
+</details>
+
+<details open>
+<summary>
+
+## Uloženo vrijeme po članu tima
+</summary>
 
 - **Vito Čuić**
     - Prvi sastanak `2h`
+    - Drugi sastanak `2h`
     - Treći sastanak `2h`
     - UML dijagrami `3h`
-    - Peti sastanak `2h`
+    - Peti sastanak `3h`
     - Šesti sastanak `4h`
+    - `[ažurirati]`
 - **Martin Golub**
     - Temeljni algoritam za 3D prikaz `8h`
     - Obrada podataka o reljefu `10h`
     - Prvi sastanak `2h`
     - Funkcionalni zahtjevi `3h`
+    - Drugi sastanak `2h`
     - Plan rada `3h`
     - Treći sastanak `2h`
     - Dizajn i stil aplikacije `16h`
@@ -253,25 +623,34 @@ gantt
     - Sekvencijski dijagrami `4h`
     - Peti sastanak `3h`
     - Dijagram razreda za frontend `2h`
+    - Tablice uloga `2h`
 - **Antonio Zulim**
     - Prvi sastanak `2h`
+    - Drugi sastanak `2h`
     - Opis projekta `2h`
     - UML dijagrami `3h`
     - Peti sastanak `3h`
+    - `[ažurirati]`
 - **Tin Karalić**
     - Prvi sastanak `2h`
 - **Marko Dorčić**
     - Prvi sastanak `2h`
+    - Drugi sastanak `2h`
     - Peti sastanak `3h`
+    - `[ažurirati]`
 - **Vinko Grančić**
     - Prvi sastanak `2h`
     - Peti sastanak `3h`
+    - `[ažurirati]`
 - **Matheo Kesar**
     - Prvi sastanak `2h`
+    - Drugi sastanak `2h`
     - Treći sastanak `2h`
     - Obrasci uporabe `2h`
-    - Peti sastanak `2h`
+    - Peti sastanak `3h`
     - Šesti sastanak `4h`
+    - `[ažurirati]`
+</details>
 
 # Dijagram pregleda promjena 
 
