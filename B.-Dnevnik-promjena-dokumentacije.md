@@ -28,3 +28,4 @@
 | 0.25 | Formatiranje sadržaja Wiki radi čitljivosti i pregled sadržaja | Martin Golub | 11.11.2025 |
 | 0.26 | Ažuriranje aktivnosti grupe | Martin Golub | 11.11.2025 |
 | 0.27 | Tablice uloga | Martin Golub | 12.11.2025 |
+| 0.28 | Link na aplikacuju u Home | Martin Golub | 12.11.2025 |

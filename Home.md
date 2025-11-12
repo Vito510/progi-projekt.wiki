@@ -9,9 +9,7 @@
 
 ---
 
-### Projekt - Planinarko
-
-<img src="./images/favicon.ico" alt="icon" align="right"/>
+### Projekt
 
 - **Tim**: `TG12.1`
 - **Naziv tima**: 8YKtD
@@ -26,5 +24,32 @@
 - **Nastavnik**: Vlado Sruk
 - **Asistent**: Marin Matjanec
 - **Demos**: Eni-Magdalena Oreč
+
+---
+
+<table>
+<tr>
+   <td colspan=2>
+
+   # Planinarko
+   </td>
+</tr>
+<tr>
+   <td>
+   
+   ![logo](/images/favicon.ico)
+   </td>
+   <td>
+
+   ![banner](/images/banner.webp)
+   </td>
+</tr>
+<tr>
+   <td colspan=2>
+
+   Aplikacija dostupna ovdje: [https://planinarko.onrender.com/](https://planinarko.onrender.com/)
+   </td>
+</tr>
+</table>
 
 ---
