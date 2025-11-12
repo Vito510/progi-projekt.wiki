@@ -37,11 +37,11 @@
 <tr>
    <td>
    
-   ![logo](/images/favicon.ico)
+   ![logo](./images/favicon.ico)
    </td>
    <td>
 
-   ![banner](/images/banner.webp)
+   ![banner](./images/banner.webp)
    </td>
 </tr>
 <tr>
