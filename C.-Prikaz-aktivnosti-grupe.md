@@ -355,7 +355,7 @@ gantt
     <tr>
         <td rowspan=4>4. Arhitektura i dizajn sustava</td>
         <td>Arhitektura sustava</td>
-        <td rowspan=4><code>9.11.2025.</code></td>
+        <td rowspan=3><code>9.11.2025.</code></td>
         <td>Čuić, Kesar</td>
         <td><kbd>Nedovršeno</kbd></td>
     </tr>
@@ -371,13 +371,13 @@ gantt
     </tr>
     <tr>
         <td>Dinamičko ponašanje aplikacije</td>
+        <td rowspan=3><code>14.12.2025.</code></td>
         <td></td>
         <td><kbd>Nije početo</kbd></td>
     </tr>
     <tr>
         <td rowspan=2>5. Arhitektura komponenata i razmještaja</td>
         <td>Dijagram komponenata</td>
-        <td rowspan=2><code>14.12.2025.</code></td>
         <td></td>
         <td><kbd>Nije početo</kbd></td>
     </tr>
