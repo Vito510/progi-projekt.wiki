@@ -12,17 +12,14 @@ zenuml
         P."dohvat parametra staze" {
             if ("korisnik nema prstupa pregledu staze") {
                 return "odbijen pristup"
+                A->K: odbijen pristup
             } else {
                 " " = B."dohvat parametra staze"
                 return "parametri staze"
+                " " = A->N."dohvat podataka o reljefu"
+                A->A."pokretanje 3D prikaza"
+                A->K: prikaz staze
             }
-        }
-        if ("odbijen pristup") {
-            return "odbijen pristup"
-        } else {
-            " " = N."dohvat podataka o reljefu"
-            "pokretanje 3D prikaza"
-            return "prikaz staze"
         }
     }
 ```

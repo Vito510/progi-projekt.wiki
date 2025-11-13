@@ -9,15 +9,16 @@ zenuml
 
     K->A."prijava" {
         P."prosljeđivanje podataka za prijavu" {
-            "postoji li profil" = B."pretraga profila"
-            if ("profil postoji") {
-                P->O."autentifikacija"
+            P->O."autentifikacija"
+            B."postoji li profil"
+            if ("profil postoji")   {
                 return "završena prijava"
                 A->A."izgradnja stranice profila"
                 A->K: prikaz stranice profila
             } else {
                 return "profil ne postoji"
-                A->K: preusmjeravanje na registraciju
+                A->A: preusmjeravanjae na registraciju
+                A->K: prikaz stranice za registraciju
             }
         }
     }
@@ -25,7 +26,6 @@ zenuml
     K->A."registracija" {
         P."prosljeđivanje podataka o registraciji" {
             B."stvaranje profila"
-            O."autentifikacija"
             return "završena prijava"
         }
         "izgradnja stranice profila"
