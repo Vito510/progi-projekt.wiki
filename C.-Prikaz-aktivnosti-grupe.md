@@ -5,7 +5,17 @@
 
 - Datum: 18. listopada 2025.
 - Prisustvovali: V. Čuić, M. Golub, A. Zulim, T. Karalić, M. Dorčić, V. Grančić, M. Kesar
-- Teme sastanka: - Uspostavljena Discord grupa svih članova - Podjela zadataka i osnovne odgovornosti članova tima - Vito Čuić: Voditelj tima, Fullstack, Dokumentacija - Martin Golub: Frontend, 3D renderanje - Antonio Zulim: Backend - Tin Karalić: Backend - Marko Dorčić: Backend, Baza podataka - Vinko Grančić: Fullstack - Matheo Kesar: Frontend - Popunjen README - Početak izrade dokumentacije
+- Teme sastanka: 
+    - Uspostavljena Discord grupa svih članova 
+    - Podjela zadataka i osnovne odgovornosti članova tima 
+        - Vito Čuić: Voditelj tima, Fullstack, Dokumentacija 
+        - Martin Golub: Frontend, 3D renderanje 
+        - Antonio Zulim: Backend - Tin Karalić: Backend 
+        - Marko Dorčić: Backend, Baza podataka 
+        - Vinko Grančić: Fullstack 
+        - Matheo Kesar: Frontend 
+    - Popunjen README 
+    - Početak izrade dokumentacije
 </details>
 
 <details open>
@@ -13,7 +23,10 @@
 
 - Datum: 21. listpoada 2025.
 - Prisustvovali: V. Čuić, M. Golub, A. Zulim, M. Dorčić, M. Kesar
-- Teme sastanka: - Demonstracija demo za 3d prikaz među timom - Brainstormanje funkcija aplikacije - Istraživanje tehnologija i dogovaranje implementacije (kakva će biti baza podataka...)
+- Teme sastanka: 
+    - Demonstracija demo za 3d prikaz među timom 
+    - Brainstormanje funkcija aplikacije 
+    - Istraživanje tehnologija i dogovaranje implementacije (kakva će biti baza podataka...)
 </details>
 
 <details open>
@@ -21,7 +34,10 @@
 
 - Datum: 25. listopada 2025.
 - Prisustvovali: V. Čuić, M. Golub, M. Kesar
-- Teme sastanka: - Popunjavanje nefunkcijskih zahtjeva - Rasprava o implementaciji vanjskih usluga - Popunjavanje dioničara
+- Teme sastanka: 
+    - Popunjavanje nefunkcijskih zahtjeva 
+    - Rasprava o implementaciji vanjskih usluga 
+    - Popunjavanje dioničara
 </details>
 
 <details open>
@@ -29,7 +45,9 @@
 
 - Datum: 2. studeni 2025.
 - Prisustvovali: V. Čuić, A. Zulim
-- Teme sastanka: - Istraživanje alata za izradu dijagrama - Ispunjavanje obrazca uporabe
+- Teme sastanka: 
+    - Istraživanje alata za izradu dijagrama 
+    - Ispunjavanje obrazca uporabe
 </details>
 
 <details open>
@@ -37,7 +55,31 @@
 
 - Datum: 8. studeni 2025.
 - Prisustvovali: V. Čuić, M. Golub, A. Zulim, M. Dorčić, V. Grančić, M. Kesar
-- Teme sastanka: - Provjeravanje specifikacija zahtjeva sustava - Ispunjavanje 4. poglavlja - Detaljnija organizacija tima za prvi rok - **Vito Čuić** - Programiranje: voditelj tima, fullstack, deployment - Dokumentacija: opis projekta, obrasci uporabe, 4. poglavlje do organizacija aplikacije - **Martin Golub** - Programiranje: frontend, dizajn i stil aplikacije, 3D karta - Dokumentacija: funkcijski zahtjevi, plan projekta, nefunkcijski zahtjevi, dioničari, sekvencijski dijagrami, dijagram razreda - **Antonio Zulim** - Programiranje: backend, rute - Dokumentacija: opis projekta, obrasci uporabe, dijagram razreda - **Tin Karalić** - Programiranje: backend, backend login - Dokumentacija: - **Marko Dorčić** - Programiranje: backend, baza podataka - Dokumentacija: baza podataka - **Vinko Grančić** - Programiranje: fullstack, frontend login - Dokumentacija: - **Matheo Kesar** - Programiranje: frontend, 2D karta, statistika rute - Dokumentacija: obrasci uporabe, 4. poglavlje do organizacija aplikacije
+- Teme sastanka: 
+    - Provjeravanje specifikacija zahtjeva sustava 
+    - Ispunjavanje 4. poglavlja 
+    - Detaljnija organizacija tima za prvi rok 
+        - **Vito Čuić** 
+            - Programiranje: voditelj tima, fullstack, deployment 
+            - Dokumentacija: opis projekta, obrasci uporabe, 4. poglavlje do organizacija aplikacije 
+        - **Martin Golub** 
+            - Programiranje: frontend, dizajn i stil aplikacije, 3D karta 
+            - Dokumentacija: funkcijski zahtjevi, plan projekta, nefunkcijski zahtjevi, dioničari, sekvencijski dijagrami, dijagram razreda 
+        - **Antonio Zulim** 
+            - Programiranje: backend, rute 
+            - Dokumentacija: opis projekta, obrasci uporabe, dijagram razreda 
+        - **Tin Karalić** 
+            - Programiranje: backend, backend login 
+            - Dokumentacija: 
+        - **Marko Dorčić** 
+            - Programiranje: backend, baza podataka 
+            - Dokumentacija: baza podataka 
+        - **Vinko Grančić** 
+            - Programiranje: fullstack, frontend login 
+            - Dokumentacija: 
+        - **Matheo Kesar** 
+            - Programiranje: frontend, 2D karta, statistika rute 
+            - Dokumentacija: obrasci uporabe, 4. poglavlje do organizacija aplikacije
 </details>
 
 <details open>
@@ -45,7 +87,9 @@
 
 - Datum: 9. studeni 2025.
 - Prisustvovali: M. Kesar, V. Čuić
-- Teme sastanka: - Ispunjavanje 4. poglavlja - Prvi deployment
+- Teme sastanka: 
+    - Ispunjavanje 4. poglavlja 
+    - Prvi deployment
 </details>
 
 # Plan rada
@@ -70,21 +114,21 @@ kanban
         Login backend @{assigned: 'Grančić, Zulim'}
         Login frontend @{assigned: 'Grančić'}
         Wiki 3. poglavlje @{assigned: 'Čuić, Zulim, Golub'}
-    Trenutno se radi
-        Wiki 4. poglavlje @{assigned: 'Zulim,Golub,Kesar,Čuić'}
-        Baza podataka v1 @{assigned: 'Dorčić'}
         Deployment @{assigned: 'Čuić'}
+        Registracija @{assigned: 'Čuić'}
+        Wiki 4. poglavlje @{assigned: 'Zulim,Golub,Kesar,Čuić'}
+    Trenutno se radi
     Treba početi raditi
-    Ne treba još početi
         Wiki 5. poglavlje
-        Wiki 6. poglavlje
-        Wiki 7. poglavlje
-        Wiki 8. poglavlje
-        Wiki 9. poglavlje
         Renderanje staza @{assigned: 'Golub'}
         Crtanje staza @{assigned: 'Golub'}
         Spremanje staza u bazu
         Uloga administratora
+    Ne treba još početi
+        Wiki 6. poglavlje
+        Wiki 7. poglavlje
+        Wiki 8. poglavlje
+        Wiki 9. poglavlje
 ```
 
 </details>
@@ -176,7 +220,8 @@ gantt
         Nefunkcijski zahtjevi i dionici : 25-10-2025, 1d
         UML dijagrami : 01-11-2025, 1d
         Opis arhitekture : 10-11-2025, 1d
-        Deployment : 09-11-2025, 2d
+        Deployment : 09-11-2025, 3d
+        Registracija : 13-11-2025, 1d
 
     section Martin Golub
         Demo 3D prikaza : 01-10-2025, 5d
@@ -190,12 +235,14 @@ gantt
         Integracija 3D prikaza u React : 05-11-2025, 3d
         Sekvencijski dijagrami : 08-11-2025, 1d
         Dijagram razreda za frontend : 09-11-2025, 1d
+        Bolji dizajn stranica i popravljanje bugova : 11-11-2025, 3d
 
     section Antonio Zulim
         Opis projekta : 21-10-2025, 1d
         UML dijagrami : 01-11-2025, 1d
         Osnovni backend API callovi i modeli : 06-11-2025, 2d
         Obrasci uprabe : 09-11-2025, 2d
+        Dijagram razreda za backend : 13-11-2025, 1d
 
     section Tin Karalić
 
@@ -212,7 +259,7 @@ gantt
         Nefunkcijski zahtjevi i dionici : 25-10-2025, 1d
         Obrasci uporabe: 02-11-2025, 1d
         Implementacija 2D karte : 05-11-2025, 4d
-        Opis arhitekture : 10-11-2025, 2d
+        Opis arhitekture : 10-11-2025, 4d
 ```
 
 </details>
@@ -314,7 +361,7 @@ gantt
         <td>Arhitektura sustava</td>
         <td rowspan=3><code>9.11.2025.</code></td>
         <td>Čuić, Kesar</td>
-        <td><kbd>Nedovršeno</kbd></td>
+        <td><kbd>Dovršeno</kbd></td>
     </tr>
     <tr>
         <td>Baza podataka</td>
@@ -324,7 +371,7 @@ gantt
     <tr>
         <td>Dijagram razreda</td>
         <td>Zulim, Golub</td>
-        <td><kbd>Nedovršeno</kbd></td>
+        <td><kbd>Dovršeno</kbd></td>
     </tr>
     <tr>
         <td>Dinamičko ponašanje aplikacije</td>
@@ -395,12 +442,12 @@ gantt
     </tr>
     <tr>
         <td>Dijagram pregleda promjena</td>
-        <td></td>
+        <td>Golub</td>
         <td><kbd>Nije početo</kbd></td>
     </tr>
     <tr>
         <td>Ključni izazovi i rješenja</td>
-        <td></td>
+        <td>Golub</td>
         <td><kbd>Nije početo</kbd></td>
     </tr>
 </table>
@@ -474,22 +521,22 @@ gantt
         <td>Login sa Google</td>
         <td rowspan=4><code>14.11.2025.</code></td>
         <td>Grančić, Čuić, Zulim</td>
-        <td><kbd>Nedovršeno</kbd></td>
+        <td><kbd>Dovršeno</kbd></td>
     </tr>
     <tr>
         <td>Fetchanje podatka o korisniku</td>
         <td>Grančić</td>
-        <td><kbd>Nedovršeno</kbd></td>
+        <td><kbd>Dovršeno</kbd></td>
     </tr>
     <tr>
         <td>Registracija korisnika</td>
-        <td>Grančić</td>
-        <td><kbd>Nedovršeno</kbd></td>
+        <td>Čuić</td>
+        <td><kbd>Dovršeno</kbd></td>
     </tr>
     <tr>
         <td>Spremanje korisnika u bazu</td>
-        <td>Zulim</td>
-        <td><kbd>Nedovršeno</kbd></td>
+        <td>Čuić</td>
+        <td><kbd>Dovršeno</kbd></td>
     </tr>
     <tr>
         <td>Uređivanje profila</td>
@@ -509,14 +556,14 @@ gantt
     </tr>
     <tr>
         <td rowspan=5>Upravljanje</td>
-        <td>Baza podataka</td>
+        <td>Struktura baze podataka</td>
         <td rowspan=1><code>14.11.2025.</code></td>
         <td>Dorčić</td>
-        <td><kbd>Nedovršeno</kbd></td>
+        <td><kbd>Dovršeno</kbd></td>
     </tr>
     <tr>
         <td>Spremanje staze</td>
-        <td rowspan=4><code>14.11.2025.</code></td>
+        <td rowspan=4><code>25.1.2025.</code></td>
         <td></td>
         <td><kbd>Nije početo</kbd></td>
     </tr>
@@ -545,7 +592,7 @@ gantt
     <tr>
         <td>Automatski deployment s maina</td>
         <td>Čuić</td>
-        <td><kbd>Nedovršeno</kbd></td>
+        <td><kbd>Dovršeno</kbd></td>
     </tr>
 </table>
 </details>
@@ -580,6 +627,7 @@ gantt
   - Peti sastanak `3h`
   - Dijagram razreda za frontend `2h`
   - Tablice uloga `2h`
+  - Bolji dizajn stranica i popravljanje bugova `8h`
 - **Antonio Zulim**
   - Prvi sastanak `2h`
   - Drugi sastanak `2h`
