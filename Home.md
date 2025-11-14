@@ -48,6 +48,9 @@
    <td colspan=2>
 
    Aplikacija dostupna ovdje: [https://planinarko.onrender.com/](https://planinarko.onrender.com/)
+
+   > [!WARNING]
+   >**Važno:** Render.com nakon nekog vremena gasi stranicu, u tom slučaju frontend će se automatski upaliti, međutim frontend ne može probuditi backend u tom slučaju otvorite https://progi-projekt.onrender.com u drugom prozoru kako biste probudili backend
    </td>
 </tr>
 </table>
