@@ -30,3 +30,6 @@
 | 0.27 | Tablice uloga | Martin Golub | 12.11.2025 |
 | 0.28 | Link na aplikacuju u Home | Martin Golub | 12.11.2025 |
 | 0.29 | Dodavanje na dijagram razreda | Martin Golub | 12.11.2025 |
+| 0.30 | Popunjavanje 4. poglavlja | Matheo Kesar | 13.11.2025 |
+| 0.31 | Dijagram razreda backenda | Antonio Zulim | 14.11.2025 |
+| 0.32 | Formatiranje teksta za 4. poglavlje | Martin Golub | 14.11.2025 |
