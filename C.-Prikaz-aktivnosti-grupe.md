@@ -43,7 +43,7 @@
 <details open>
 <summary>4. Sastanak</summary>
 
-- Datum: 2. studeni 2025.
+- Datum: 1. studeni 2025.
 - Prisustvovali: V. Čuić, A. Zulim
 - Teme sastanka: 
     - Istraživanje alata za izradu dijagrama 
@@ -167,7 +167,7 @@ gantt
         1. Sastanak : milestone, 18-10-2025, 0d
         2. Sastanak : milestone, 21-10-2025, 0d
         3. Sastanak : milestone, 25-10-2025, 0d
-        4. Sastanak : milestone, 02-11-2025, 0d
+        4. Sastanak : milestone, 01-11-2025, 0d
         5. Sastanak : milestone, 08-11-2025, 0d
         6. Sastanak : milestone, 09-11-2025, 0d
 
@@ -209,7 +209,7 @@ gantt
         1. Sastanak : milestone, 18-10-2025, 0d
         2. Sastanak : milestone, 21-10-2025, 0d
         3. Sastanak : milestone, 25-10-2025, 0d
-        4. Sastanak : milestone, 02-11-2025, 0d
+        4. Sastanak : milestone, 01-11-2025, 0d
         5. Sastanak : milestone, 08-11-2025, 0d
         6. Sastanak : milestone, 09-11-2025, 0d
 
@@ -241,8 +241,9 @@ gantt
         Opis projekta : 21-10-2025, 1d
         UML dijagrami : 01-11-2025, 1d
         Osnovni backend API callovi i modeli : 06-11-2025, 2d
-        Obrasci uprabe : 09-11-2025, 2d
-        Dijagram razreda za backend : 13-11-2025, 1d
+        Obrasci uporabe : 06-11-2025, 4d
+        Login - popravljanje bugova : 10-11-2025, 1d
+        Dijagram razreda za backend : 13-11-2025, 2d
 
     section Tin Karalić
 
@@ -608,7 +609,7 @@ gantt
   - Prvi sastanak `2h`
   - Drugi sastanak `2h`
   - Treći sastanak `2h`
-  - UML dijagrami `3h`
+  - Četvrti sastanak - UML dijagrami`3h`
   - Peti sastanak `3h`
   - Šesti sastanak `4h`
   - `[ažurirati]`
@@ -632,9 +633,12 @@ gantt
   - Prvi sastanak `2h`
   - Drugi sastanak `2h`
   - Opis projekta `2h`
-  - UML dijagrami `3h`
+  - Četvrti sastanak - UML dijagrami`3h`
+  - Dijagrami obrazaca `5h`
   - Peti sastanak `3h`
-  - `[ažurirati]`
+  - Osnovna struktura backenda `6h`
+  - Login bugovi, CORS error `4h`
+  - Dijagram razreda backenda `4h`
 - **Tin Karalić**
   - Prvi sastanak `2h`
 - **Marko Dorčić**
