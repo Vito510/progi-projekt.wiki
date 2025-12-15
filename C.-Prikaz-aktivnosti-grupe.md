@@ -96,36 +96,36 @@
 <summary>7. Sastanak</summary>
 
 - Datum: 15. prosinac 2025.
-- Prisustvovali: V. Čuić, M. Golub, A. Zulim, M. Kesar
+- Prisustvovali: V. Čuić, M. Golub, A. Zulim, M. Kesar, M. Dorčić
 - Teme sastanka: 
     - Detaljna podjela uloga za Wiki
-        - Dijagram stanja - `A`
-        - Dijagram aktivnosti - `A` 
-        - Dijagram komponenata - `B`
-        - Dijagram razmještaja - `B`
-        - Ispitivanje komponenti - `C`
-        - Ispitivanje sustava - `C`
-        - Korištene tehnologije i alati - `D`
-        - Opis pristupa aplikciji na javnom poslužitelju - `D`
-        - Zaključak i budući rad - `E`
-        - Ključni izazovi i rješenja - `E`
+        - Dijagram stanja - `zulim`
+        - Dijagram aktivnosti - `karalic` 
+        - Dijagram komponenata - `kesar`
+        - Dijagram razmještaja - `dorcic`
+        - Ispitivanje komponenti - `cuic`
+        - Ispitivanje sustava - `cuic`
+        - Korištene tehnologije i alati - `grancic`
+        - Opis pristupa aplikciji na javnom poslužitelju - `cuic`
+        - Zaključak i budući rad - `dorcic`
+        - Ključni izazovi i rješenja - `grancic`
     - Detaljna podjela uloga za implementaciju
-        - 3D karta staza - `Golub`
-        - Crtanje staza - `Golub`
-        - Statistike staze - `Kesar`
-        - Preimenovanje profila - `A`
-        - Brisanje profila - `A`
-        - Admin uloga - `A`
-        - Pretraživanje profila - `B`
-        - Spremanje staze - `C`
-        - Učitavanje staza - `C`
-        - Ocjenjivanje staze zvjezdicom - `C`
-        - Postavljanje vidljivosti staze - `C`
-        - Uređivanje whiteliste staze - `D`
-        - Link za dijeljenje staze - `D`
-        - Dohvat najboljih staza - `E`
-        - Dohvat staza profila - `E`
-        - Sortiranje staza profila - `E`
+        - 3D karta staza - `golub`
+        - Crtanje staza - `golub`
+        - Statistike staze - `kesar`
+        - Preimenovanje profila - `dorcic`
+        - Brisanje profila - `dorcic`
+        - Admin uloga - `grancic`
+        - Pretraživanje profila - `grancic`
+        - Spremanje staze - `zulim kesar`
+        - Učitavanje staza - `zulim kesar`
+        - Dohvat najboljih staza - `dorcic`
+        - Dohvat staza profila - `dorcic`
+        - Ocjenjivanje staze zvjezdicom - `zulim kesar`
+        - Postavljanje vidljivosti staze - `zulim kesar`
+        - Uređivanje whiteliste staze - `zulim kesar`
+        - Link za dijeljenje staze - `karalic`
+        - Sortiranje staza profila - `karalic`
 </details>
 
 # Plan rada
@@ -492,6 +492,13 @@ gantt
     <tr>
         <td>Ključni izazovi i rješenja</td>
         <td>E</td>
+        <td><kbd>Nije početo</kbd></td>
+    </tr>
+    <tr>
+        <td>Prezentacija</td>
+        <td>-</td>
+        <td><code>25.1.2025.</code></td>
+        <td>???</td>
         <td><kbd>Nije početo</kbd></td>
     </tr>
 </table>
