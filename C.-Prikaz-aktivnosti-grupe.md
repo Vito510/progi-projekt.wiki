@@ -92,6 +92,42 @@
     - Prvi deployment
 </details>
 
+<details open>
+<summary>7. Sastanak</summary>
+
+- Datum: 15. prosinac 2025.
+- Prisustvovali: V. Čuić, M. Golub, A. Zulim, M. Kesar
+- Teme sastanka: 
+    - Detaljna podjela uloga za Wiki
+        - Dijagram stanja - `A`
+        - Dijagram aktivnosti - `A` 
+        - Dijagram komponenata - `B`
+        - Dijagram razmještaja - `B`
+        - Ispitivanje komponenti - `C`
+        - Ispitivanje sustava - `C`
+        - Korištene tehnologije i alati - `D`
+        - Opis pristupa aplikciji na javnom poslužitelju - `D`
+        - Zaključak i budući rad - `E`
+        - Ključni izazovi i rješenja - `E`
+    - Detaljna podjela uloga za implementaciju
+        - 3D karta staza - `Golub`
+        - Crtanje staza - `Golub`
+        - Statistike staze - `Kesar`
+        - Preimenovanje profila - `A`
+        - Brisanje profila - `A`
+        - Admin uloga - `A`
+        - Pretraživanje profila - `B`
+        - Spremanje staze - `C`
+        - Učitavanje staza - `C`
+        - Ocjenjivanje staze zvjezdicom - `C`
+        - Postavljanje vidljivosti staze - `C`
+        - Uređivanje whiteliste staze - `D`
+        - Link za dijeljenje staze - `D`
+        - Dohvat najboljih staza - `E`
+        - Dohvat staza profila - `E`
+        - Sortiranje staza profila - `E`
+</details>
+
 # Plan rada
 
 <details open>
@@ -170,6 +206,7 @@ gantt
         4. Sastanak : milestone, 02-11-2025, 0d
         5. Sastanak : milestone, 08-11-2025, 0d
         6. Sastanak : milestone, 09-11-2025, 0d
+        7. Sastanak : milestone, 15-12-2025, 0d
 
     section Labosi
         1. Labos : milestone, 07-10-2025, 0d
@@ -212,6 +249,7 @@ gantt
         4. Sastanak : milestone, 02-11-2025, 0d
         5. Sastanak : milestone, 08-11-2025, 0d
         6. Sastanak : milestone, 09-11-2025, 0d
+        7. Sastanak : milestone, 15-12-2025, 0d
 
     section Vito Čuić
         Uspostavljanje GitHuba : 06-10-2025, 1d
@@ -357,7 +395,7 @@ gantt
         <td><kbd>Dovršeno</kbd></td>
     </tr>
     <tr>
-        <td rowspan=4>4. Arhitektura i dizajn sustava</td>
+        <td rowspan=5>4. Arhitektura i dizajn sustava</td>
         <td>Arhitektura sustava</td>
         <td rowspan=3><code>9.11.2025.</code></td>
         <td>Čuić, Kesar</td>
@@ -374,53 +412,58 @@ gantt
         <td><kbd>Dovršeno</kbd></td>
     </tr>
     <tr>
-        <td>Dinamičko ponašanje aplikacije</td>
-        <td rowspan=3><code>14.12.2025.</code></td>
-        <td></td>
+        <td>Dijagram stanja</td>
+        <td rowspan=4><code>14.12.2025.</code></td>
+        <td>A</td>
+        <td><kbd>Nije početo</kbd></td>
+    </tr>
+    <tr>
+        <td>Dijagram aktivnosti</td>
+        <td>A</td>
         <td><kbd>Nije početo</kbd></td>
     </tr>
     <tr>
         <td rowspan=2>5. Arhitektura komponenata i razmještaja</td>
         <td>Dijagram komponenata</td>
-        <td></td>
+        <td>B</td>
         <td><kbd>Nije početo</kbd></td>
     </tr>
     <tr>
         <td>Dijagram razmještaja</td>
-        <td></td>
+        <td>B</td>
         <td><kbd>Nije početo</kbd></td>
     </tr>
     <tr>
         <td rowspan=2>6. Ispitivanje programskog rješenja</td>
         <td>Ispitivanje komponenti</td>
         <td rowspan=2><code>21.12.2025.</code></td>
-        <td></td>
+        <td>C</td>
         <td><kbd>Nije početo</kbd></td>
     </tr>
     <tr>
         <td>Ispitivanje sustava</td>
-        <td></td>
+        <td>C</td>
         <td><kbd>Nije početo</kbd></td>
     </tr>
     <tr>
         <td>7. Tehnologije za implementaciju aplikacije</td>
         <td>Korištene tehnologije i alati</td>
         <td><code>11.1.2025.</code></td>
-        <td></td>
+        <td>D</td>
         <td><kbd>Nije početo</kbd></td>
     </tr>
     <tr>
         <td>8. Upute za puštanje u pogon</td>
         <td>Opis pristupa aplikciji na javnom poslužitelju</td>
         <td><code>18.1.2025.</code></td>
-        <td></td>
+        <td>D</td>
         <td><kbd>Nije početo</kbd></td>
     </tr>
     <tr>
         <td>9. Zaključak i budući rad</td>
         <td>-</td>
         <td><code>25.1.2025.</code></td>
-        <td></td>
+        <td>E</td>
         <td><kbd>Nije početo</kbd></td>
     </tr>
     <tr>
@@ -428,17 +471,17 @@ gantt
         <td>Dnevnik sastajanja</td>
         <td rowspan=5><code>25.1.2025.</code></td>
         <td>Golub</td>
-        <td><kbd>Kontinuirano</kbd></td>
+        <td><kbd>Nedovršeno</kbd></td>
     </tr>
     <tr>
         <td>Plan rada</td>
         <td>Golub</td>
-        <td><kbd>Kontinuirano</kbd></td>
+        <td><kbd>Nedovršeno</kbd></td>
     </tr>
     <tr>
         <td>Tablica aktivnosti</td>
         <td>Golub</td>
-        <td><kbd>Kontinuirano</kbd></td>
+        <td><kbd>Nedovršeno</kbd></td>
     </tr>
     <tr>
         <td>Dijagram pregleda promjena</td>
@@ -447,7 +490,7 @@ gantt
     </tr>
     <tr>
         <td>Ključni izazovi i rješenja</td>
-        <td>Golub</td>
+        <td>E</td>
         <td><kbd>Nije početo</kbd></td>
     </tr>
 </table>
@@ -517,7 +560,7 @@ gantt
         <td><kbd>Nije početo</kbd></td>
     </tr>
     <tr>
-        <td rowspan=7>Profil</td>
+        <td rowspan=8>Profil</td>
         <td>Login sa Google</td>
         <td rowspan=4><code>14.11.2025.</code></td>
         <td>Grančić, Čuić, Zulim</td>
@@ -539,23 +582,28 @@ gantt
         <td><kbd>Dovršeno</kbd></td>
     </tr>
     <tr>
-        <td>Uređivanje profila</td>
-        <td rowspan=3><code>25.1.2025.</code></td>
-        <td></td>
+        <td>Preimenovanje profila</td>
+        <td rowspan=4><code>25.1.2025.</code></td>
+        <td>A</td>
         <td><kbd>Nije početo</kbd></td>
     </tr>
     <tr>
         <td>Brisanje profila</td>
-        <td></td>
+        <td>A</td>
         <td><kbd>Nije početo</kbd></td>
     </tr>
     <tr>
         <td>Admin uloga</td>
-        <td></td>
+        <td>A</td>
         <td><kbd>Nije početo</kbd></td>
     </tr>
     <tr>
-        <td rowspan=5>Upravljanje</td>
+        <td>Pretraživanje profila</td>
+        <td>B</td>
+        <td><kbd>Nije početo</kbd></td>
+    </tr>
+    <tr>
+        <td rowspan=10>Staze</td>
         <td>Struktura baze podataka</td>
         <td rowspan=1><code>14.11.2025.</code></td>
         <td>Dorčić</td>
@@ -563,23 +611,48 @@ gantt
     </tr>
     <tr>
         <td>Spremanje staze</td>
-        <td rowspan=4><code>25.1.2025.</code></td>
-        <td></td>
+        <td rowspan=9><code>25.1.2025.</code></td>
+        <td>C</td>
         <td><kbd>Nije početo</kbd></td>
     </tr>
     <tr>
         <td>Učitavanje staza</td>
-        <td></td>
+        <td>C</td>
         <td><kbd>Nije početo</kbd></td>
     </tr>
     <tr>
-        <td>Zvjezdice</td>
-        <td></td>
+        <td>Ocjenjivanje staze zvjezdicom</td>
+        <td>C</td>
         <td><kbd>Nije početo</kbd></td>
     </tr>
     <tr>
-        <td>Učitavanje staza</td>
-        <td></td>
+        <td>Postavljanje vidljivosti staze</td>
+        <td>C</td>
+        <td><kbd>Nije početo</kbd></td>
+    </tr>
+    <tr>
+        <td>Uređivanje whiteliste staze</td>
+        <td>D</td>
+        <td><kbd>Nije početo</kbd></td>
+    </tr>
+    <tr>
+        <td>Link za dijeljenje staze</td>
+        <td>D</td>
+        <td><kbd>Nije početo</kbd></td>
+    </tr>
+    <tr>
+        <td>Dohvat najboljih staza</td>
+        <td>E</td>
+        <td><kbd>Nije početo</kbd></td>
+    </tr>
+    <tr>
+        <td>Dohvat staza profila</td>
+        <td>E</td>
+        <td><kbd>Nije početo</kbd></td>
+    </tr>
+    <tr>
+        <td>Sortiranje staza profila </br>(po zvjezdicama i datumu stvaranja)</td>
+        <td>E</td>
         <td><kbd>Nije početo</kbd></td>
     </tr>
     <tr>
