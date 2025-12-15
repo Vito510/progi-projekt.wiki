@@ -34,3 +34,5 @@
 | 0.31 | Dijagram razreda backenda | Antonio Zulim | 14.11.2025 |
 | 0.32 | Formatiranje teksta za 4. poglavlje | Martin Golub | 14.11.2025 |
 | 0.33 | Ažuriranje aktivnosti grupe | Martin Golub | 14.11.2025 |
+| 0.34 | Prepravljanje 4. poglavlja | Matheo Kesar | 14.11.2025 |
+| 0.35 | Dovršavanje dijagrama razreda | Antonio Zulim | 14.11.2025 |
