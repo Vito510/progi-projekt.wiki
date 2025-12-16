@@ -131,6 +131,7 @@
         - Pretraživanje profila - `grancic`
         - Spremanje staze - `zulim kesar`
         - Učitavanje staza - `zulim kesar`
+        - Brisanje staza - `zulim kesar`
         - Dohvat najboljih staza - `dorcic`
         - Dohvat staza profila - `dorcic`
         - Ocjenjivanje staze zvjezdicom - `zulim kesar`
@@ -573,7 +574,7 @@ gantt
         <td><kbd>Nije početo</kbd></td>
     </tr>
     <tr>
-        <td rowspan=10>Staze</td>
+        <td rowspan=11>Staze</td>
         <td>Struktura baze podataka</td>
         <td rowspan=1><code>14.11.2025.</code></td>
         <td>Dorčić</td>
@@ -581,12 +582,17 @@ gantt
     </tr>
     <tr>
         <td>Spremanje staze</td>
-        <td rowspan=9><code>25.1.2025.</code></td>
+        <td rowspan=10><code>25.1.2025.</code></td>
         <td>Zulim, Kesar</td>
         <td><kbd>Nije početo</kbd></td>
     </tr>
     <tr>
         <td>Učitavanje staza</td>
+        <td>Zulim, Kesar</td>
+        <td><kbd>Nije početo</kbd></td>
+    </tr>
+    <tr>
+        <td>Brisanje staza</td>
         <td>Zulim, Kesar</td>
         <td><kbd>Nije početo</kbd></td>
     </tr>
