@@ -36,3 +36,5 @@
 | 0.33 | Ažuriranje aktivnosti grupe | Martin Golub | 14.11.2025 |
 | 0.34 | Prepravljanje 4. poglavlja | Matheo Kesar | 14.11.2025 |
 | 0.35 | Dovršavanje dijagrama razreda | Antonio Zulim | 14.11.2025 |
+| 0.36 | Upis 7. sastanka | Martin Golub | 15.12.2025 |
+| 0.37 | Ažuriranje tablice uloga | Martin Golub | 16.12.2025 |
