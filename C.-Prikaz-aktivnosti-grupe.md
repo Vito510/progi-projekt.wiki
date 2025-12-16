@@ -1,4 +1,12 @@
+
+
 # Dnevnik sastajanja
+
+<details open>
+<summary>
+
+### Lista sastanka
+</summary>
 
 <details open>
 <summary>1. Sastanak</summary>
@@ -132,6 +140,8 @@
         - Sortiranje staza profila - `karalic`
 </details>
 
+</details>
+
 # Plan rada
 
 <details open>
@@ -236,94 +246,6 @@ gantt
         1. Labos : milestone, 07-10-2025, 0d
         2. Labos : milestone, 21-10-2025, 0d
         3. Labos : milestone, 11-11-2025, 0d
-```
-
-</details>
-
-> [!NOTE]
-> Dokumentacija o Mermaid Kanban dijagramima: https://mermaid.js.org/syntax/kanban.html
->
-> Dokumentacija o Mermaid Ganntt dijagramima: https://mermaid.js.org/syntax/gantt.html
-
-# Tablica aktivnosti
-
-<details open>
-<summary>
-
-## Gantt dijagram aktivnosti grupe
-
-</summary>
-
-```mermaid
-gantt
-    title Dijagram aktivnosti
-    dateFormat DD-MM-YYYY
-
-    section Raspored
-        Rok predaje prvi ciklus                 : vert, 14-11-2025, 0d
-        Početak semestra                        : milestone, 29-09-2025, 0d
-        Međuispiti                              : 17-11-2025, 21d
-        Završni ispiti                          : 02-02-2026, 14d
-        Rok predaje projekta i prezentacije     : vert, 21-01-2026, 0d
-
-    section Sastanci
-        1. Sastanak : milestone, 18-10-2025, 0d
-        2. Sastanak : milestone, 21-10-2025, 0d
-        3. Sastanak : milestone, 25-10-2025, 0d
-        4. Sastanak : milestone, 01-11-2025, 0d
-        5. Sastanak : milestone, 08-11-2025, 0d
-        6. Sastanak : milestone, 09-11-2025, 0d
-        7. Sastanak : milestone, 15-12-2025, 0d
-
-    section Vito Čuić
-        Uspostavljanje GitHuba : 06-10-2025, 1d
-        Opis projekta : 18-10-2025, 1d
-        Opis projekta : 21-10-2025, 1d
-        Nefunkcijski zahtjevi i dionici : 25-10-2025, 1d
-        UML dijagrami : 01-11-2025, 1d
-        Opis arhitekture : 10-11-2025, 1d
-        Deployment : 09-11-2025, 3d
-        Registracija : 13-11-2025, 1d
-
-    section Martin Golub
-        Demo 3D prikaza : 01-10-2025, 5d
-        Razvoj algoritma za 3D prikaz : 06-10-2025, 6d
-        Obrada podataka o reljefu : 15-10-2025, 5d
-        Funkcijski zahtjevi : 20-10-2025, 1d
-        Plan rada : 24-10-2025, 1d
-        Nefunkcijski zahtjevi i dionici : 25-10-2025, 1d
-        Dizajn stranica : 26-10-2025, 5d
-        Implementacija React biblioteke : 31-10-2025, 3d
-        Integracija 3D prikaza u React : 05-11-2025, 3d
-        Sekvencijski dijagrami : 08-11-2025, 1d
-        Dijagram razreda za frontend : 09-11-2025, 1d
-        Bolji dizajn stranica i popravljanje bugova : 11-11-2025, 3d
-        Čišćenje koda : 14-12-2025, 1d
-
-    section Antonio Zulim
-        Opis projekta : 21-10-2025, 1d
-        UML dijagrami : 01-11-2025, 1d
-        Osnovni backend API callovi i modeli : 06-11-2025, 2d
-        Obrasci uporabe : 06-11-2025, 4d
-        Login - popravljanje bugova : 10-11-2025, 1d
-        Dijagram razreda za backend : 13-11-2025, 2d
-
-    section Tin Karalić
-
-    section Marko Dorčić
-        Baza podataka : 09-11-2025, 1d
-        Baza podataka (dokumentacija) : 10-11-2025, 1d
-
-    section Vinko Grančić
-        Login stranica : 04-11-2025, 1d
-        Login backend i frontend : 07-11-2025, 4d
-
-    section Matheo Kesar
-        Opis projekta : 21-10-2025, 1d
-        Nefunkcijski zahtjevi i dionici : 25-10-2025, 1d
-        Obrasci uporabe: 02-11-2025, 1d
-        Implementacija 2D karte : 05-11-2025, 4d
-        Opis arhitekture : 10-11-2025, 4d
 ```
 
 </details>
@@ -716,6 +638,94 @@ gantt
         <td><kbd>Dovršeno</kbd></td>
     </tr>
 </table>
+</details>
+
+> [!NOTE]
+> Dokumentacija o Mermaid Kanban dijagramima: https://mermaid.js.org/syntax/kanban.html
+>
+> Dokumentacija o Mermaid Ganntt dijagramima: https://mermaid.js.org/syntax/gantt.html
+
+# Tablica aktivnosti
+
+<details open>
+<summary>
+
+## Gantt dijagram aktivnosti grupe
+
+</summary>
+
+```mermaid
+gantt
+    title Dijagram aktivnosti
+    dateFormat DD-MM-YYYY
+
+    section Raspored
+        Rok predaje prvi ciklus                 : vert, 14-11-2025, 0d
+        Početak semestra                        : milestone, 29-09-2025, 0d
+        Međuispiti                              : 17-11-2025, 21d
+        Završni ispiti                          : 02-02-2026, 14d
+        Rok predaje projekta i prezentacije     : vert, 21-01-2026, 0d
+
+    section Sastanci
+        1. Sastanak : milestone, 18-10-2025, 0d
+        2. Sastanak : milestone, 21-10-2025, 0d
+        3. Sastanak : milestone, 25-10-2025, 0d
+        4. Sastanak : milestone, 01-11-2025, 0d
+        5. Sastanak : milestone, 08-11-2025, 0d
+        6. Sastanak : milestone, 09-11-2025, 0d
+        7. Sastanak : milestone, 15-12-2025, 0d
+
+    section Vito Čuić
+        Uspostavljanje GitHuba : 06-10-2025, 1d
+        Opis projekta : 18-10-2025, 1d
+        Opis projekta : 21-10-2025, 1d
+        Nefunkcijski zahtjevi i dionici : 25-10-2025, 1d
+        UML dijagrami : 01-11-2025, 1d
+        Opis arhitekture : 10-11-2025, 1d
+        Deployment : 09-11-2025, 3d
+        Registracija : 13-11-2025, 1d
+
+    section Martin Golub
+        Demo 3D prikaza : 01-10-2025, 5d
+        Razvoj algoritma za 3D prikaz : 06-10-2025, 6d
+        Obrada podataka o reljefu : 15-10-2025, 5d
+        Funkcijski zahtjevi : 20-10-2025, 1d
+        Plan rada : 24-10-2025, 1d
+        Nefunkcijski zahtjevi i dionici : 25-10-2025, 1d
+        Dizajn stranica : 26-10-2025, 5d
+        Implementacija React biblioteke : 31-10-2025, 3d
+        Integracija 3D prikaza u React : 05-11-2025, 3d
+        Sekvencijski dijagrami : 08-11-2025, 1d
+        Dijagram razreda za frontend : 09-11-2025, 1d
+        Bolji dizajn stranica i popravljanje bugova : 11-11-2025, 3d
+        Čišćenje koda : 14-12-2025, 1d
+
+    section Antonio Zulim
+        Opis projekta : 21-10-2025, 1d
+        UML dijagrami : 01-11-2025, 1d
+        Osnovni backend API callovi i modeli : 06-11-2025, 2d
+        Obrasci uporabe : 06-11-2025, 4d
+        Login - popravljanje bugova : 10-11-2025, 1d
+        Dijagram razreda za backend : 13-11-2025, 2d
+
+    section Tin Karalić
+
+    section Marko Dorčić
+        Baza podataka : 09-11-2025, 1d
+        Baza podataka (dokumentacija) : 10-11-2025, 1d
+
+    section Vinko Grančić
+        Login stranica : 04-11-2025, 1d
+        Login backend i frontend : 07-11-2025, 4d
+
+    section Matheo Kesar
+        Opis projekta : 21-10-2025, 1d
+        Nefunkcijski zahtjevi i dionici : 25-10-2025, 1d
+        Obrasci uporabe: 02-11-2025, 1d
+        Implementacija 2D karte : 05-11-2025, 4d
+        Opis arhitekture : 10-11-2025, 4d
+```
+
 </details>
 
 <details open>
