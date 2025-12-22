@@ -168,12 +168,13 @@ kanban
         Deployment @{assigned: 'Čuić'}
         Registracija @{assigned: 'Čuić'}
         Wiki 4. poglavlje v1 @{assigned: 'Zulim,Golub,Kesar,Čuić'}
+        Graphics quality @{assigned: 'Golub'}
+        Uređivanje točaka @{assigned: 'Golub'}
     Trenutno se radi
         Wiki 4. poglavlje v2 @{assigned: 'Zulim,Karalić'}
-        Graphics quality @{assigned: 'Golub'}
         Renderanje staza @{assigned: 'Golub'}
-        Uređivanje točaka @{assigned: 'Golub'}
         Postavljanje točaka @{assigned: 'Golub'}
+        Bolji stil karte @{assigned: 'Golub'}
     Treba početi raditi
         Wiki 5. poglavlje @{assigned: 'Kesar, Dorčić'}
         Wiki 6. poglavlje @{assigned: 'Čuić'}
@@ -192,7 +193,6 @@ kanban
         Link za dijeljenje staze @{assigned: 'Karalić'}
         Sortiranje staze profila @{assigned: 'Karalić'}
     Ne treba još početi
-        Bolji stil karte @{assigned: 'Golub'}
         Wiki 7. poglavlje @{assigned: 'Grančić'}
         Wiki 8. poglavlje @{assigned: 'Čuić'}
         Wiki 9. poglavlje @{assigned: 'Dorčić'}
@@ -227,11 +227,11 @@ gantt
         Međuispiti                                                                                              : tm, after t7, 21d
         Analiza, retrospektiva i planiranje iteracija. Iterativna implementacija projekta.                      : t8, after tm, 7d
         Implementacija ključnih FZ. Definiranje ispitnih slučajeva.                                             : t9, after t8, 7d
-        Iterativna implementacija i kontinuirano ispitivanje. Timska analiza implementacije.                    : t10, after t9, 7d
+        Iterativna implementacija i kontinuirano ispitivanje. Timska analiza implementacije.                    : t10, after t9, 12-01-2026
         Provođenje ispitivanja aplikacije. Dokumentiranje ispitivanja programske potpore.                       : t11, after t10, 7d
         Dovršetak implementacije i projektne dokumentacije. Puštanje završne inačice na javni poslužitelj.      : t12, after t11, 7d
         Drugo bodovanje projekta i usmeno ispitivanje                                                           : t13, after t12, 7d
-        Završni ispiti                                                                                          : tz, after t13, 14d
+        Završni ispiti                                                                                          : tz, 02-02-2026, 14d
         Rok predaje projekta i prezentacije                                                                     : vert, 21-01-2026, 0d
 
     section Sastanci
@@ -247,6 +247,7 @@ gantt
         1. Labos : milestone, 07-10-2025, 0d
         2. Labos : milestone, 21-10-2025, 0d
         3. Labos : milestone, 11-11-2025, 0d
+        4. Labos : milestone, 13-01-2026, 0d
 ```
 
 </details>
@@ -503,7 +504,7 @@ gantt
         <td>Odabir grafičke kvalitete</td>
         <td rowspan=6><code>21.1.2025.</code></td>
         <td>Golub</td>
-        <td><kbd>Nedovršeno</kbd></td>
+        <td><kbd>Dovršeno</kbd></td>
     </tr>
     <tr>
         <td>Stvaranje točaka na karti</td>
@@ -513,7 +514,7 @@ gantt
     <tr>
         <td>Uređivanje točaka staze</td>
         <td>Golub</td>
-        <td><kbd>Nedovršeno</kbd></td>
+        <td><kbd>Dovršeno</kbd></td>
     </tr>
     <tr>
         <td>Renderanje staza</td>
@@ -705,6 +706,8 @@ gantt
         Dijagram razreda za frontend : 09-11-2025, 1d
         Bolji dizajn stranica i popravljanje bugova : 11-11-2025, 3d
         Čišćenje koda : 14-12-2025, 1d
+        Redizajn kartice staze : 15-12-2025, 3d
+        Stranica za uređivanje staze : 18-12-2025, 5d
 
     section Antonio Zulim
         Opis projekta : 21-10-2025, 1d
@@ -766,6 +769,8 @@ gantt
   - Tablice uloga `2h`
   - Bolji dizajn stranica i popravljanje bugova `8h`
   - Čišćenje koda, gumbi za uređivanje i brisanje profila `6h`
+  - Redizajn kartice staze `7h`
+  - Stranica za uređivanje staze `17h`
 - **Antonio Zulim**
   - Prvi sastanak `2h`
   - Drugi sastanak `2h`

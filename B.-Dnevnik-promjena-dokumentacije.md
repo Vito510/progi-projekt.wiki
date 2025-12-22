@@ -39,3 +39,4 @@
 | 0.36 | Upis 7. sastanka | Martin Golub | 15.12.2025 |
 | 0.37 | Ažuriranje tablice uloga | Martin Golub | 16.12.2025 |
 | 0.38 | Dodavanje uloge za brisanje staza | Martin Golub | 16.12.2025 |
+| 0.39 | Ažuriranje aktivnosti | Martin Golub | 22.12.2025 |
