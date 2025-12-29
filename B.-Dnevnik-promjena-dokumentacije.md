@@ -40,3 +40,4 @@
 | 0.37 | Ažuriranje tablice uloga | Martin Golub | 16.12.2025 |
 | 0.38 | Dodavanje uloge za brisanje staza | Martin Golub | 16.12.2025 |
 | 0.39 | Ažuriranje aktivnosti | Martin Golub | 22.12.2025 |
+| 0.40 | Novi dijagram razreda frontenda | Martin Golub | 29.12.2025 |

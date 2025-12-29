@@ -170,11 +170,12 @@ kanban
         Wiki 4. poglavlje v1 @{assigned: 'Zulim,Golub,Kesar,Čuić'}
         Graphics quality @{assigned: 'Golub'}
         Uređivanje točaka @{assigned: 'Golub'}
+        Renderanje staza @{assigned: 'Golub'}
     Trenutno se radi
         Wiki 4. poglavlje v2 @{assigned: 'Zulim,Karalić'}
-        Renderanje staza @{assigned: 'Golub'}
         Postavljanje točaka @{assigned: 'Golub'}
         Bolji stil karte @{assigned: 'Golub'}
+        Ažuriranje dij. razreda @{assigned: 'Golub, Zulim'}
     Treba početi raditi
         Wiki 5. poglavlje @{assigned: 'Kesar, Dorčić'}
         Wiki 6. poglavlje @{assigned: 'Čuić'}
@@ -197,7 +198,6 @@ kanban
         Wiki 8. poglavlje @{assigned: 'Čuić'}
         Wiki 9. poglavlje @{assigned: 'Dorčić'}
         Wiki kljucni izazovi @{assigned: 'Grančić'}
-        Ažuriranje dij. razreda @{assigned: 'Golub, Zulim'}
         Ažuriranje dij. baze @{assigned: 'Dorčić'}
         Prezentacija
 ```
@@ -519,7 +519,7 @@ gantt
     <tr>
         <td>Renderanje staza</td>
         <td>Golub</td>
-        <td><kbd>Nedovršeno</kbd></td>
+        <td><kbd>Dovršeno</kbd></td>
     </tr>
     <tr>
         <td>Bolji stil 3D karte</td>
@@ -708,6 +708,8 @@ gantt
         Čišćenje koda : 14-12-2025, 1d
         Redizajn kartice staze : 15-12-2025, 3d
         Stranica za uređivanje staze : 18-12-2025, 5d
+        Razvrstavanje koda u klase : 23-12-2025, 3d
+        Prikazivanje staze na terenu : 26-12-2025, 4d
 
     section Antonio Zulim
         Opis projekta : 21-10-2025, 1d
@@ -771,6 +773,8 @@ gantt
   - Čišćenje koda, gumbi za uređivanje i brisanje profila `6h`
   - Redizajn kartice staze `7h`
   - Stranica za uređivanje staze `17h`
+  - Razvrstavanje koda u klase `8h`
+  - Prikazivanje staze na terenu `12h`
 - **Antonio Zulim**
   - Prvi sastanak `2h`
   - Drugi sastanak `2h`
