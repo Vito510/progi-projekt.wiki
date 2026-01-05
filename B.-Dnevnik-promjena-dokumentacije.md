@@ -41,3 +41,4 @@
 | 0.38 | Dodavanje uloge za brisanje staza | Martin Golub | 16.12.2025 |
 | 0.39 | Ažuriranje aktivnosti | Martin Golub | 22.12.2025 |
 | 0.40 | Novi dijagram razreda frontenda | Martin Golub | 29.12.2025 |
+| 0.41 | Zapis 8. sastanka | Martin Golub | 5.1.2026 |

@@ -140,6 +140,15 @@
         - Link za dijeljenje staze - `karalic`
         - Sortiranje staza profila - `karalic`
 </details>
+<details open>
+<summary>8. Sastanak</summary>
+
+- Datum: 5. siječanj 2026.
+- Prisustvovali: V. Čuić, M. Golub, A. Zulim, M. Kesar, M. Dorčić, V. Grančić
+- Teme sastanka: 
+    - interna prezentacija trenutne implementacije
+    - dogovor o daljnjoj implementaciji
+</details>
 
 </details>
 
