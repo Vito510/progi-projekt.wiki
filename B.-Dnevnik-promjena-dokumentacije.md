@@ -42,3 +42,4 @@
 | 0.39 | Ažuriranje aktivnosti | Martin Golub | 22.12.2025 |
 | 0.40 | Novi dijagram razreda frontenda | Martin Golub | 29.12.2025 |
 | 0.41 | Zapis 8. sastanka | Martin Golub | 5.1.2026 |
+| 0.42 | Napravljeni dijagrami stanja | Antonio Zulim | 5.1.2026 |

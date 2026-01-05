@@ -51,7 +51,7 @@
 <details open>
 <summary>4. Sastanak</summary>
 
-- Datum: 1. studeni 2025.
+- Datum: 1. studenog 2025.
 - Prisustvovali: V. Čuić, A. Zulim
 - Teme sastanka: 
     - Istraživanje alata za izradu dijagrama 
@@ -61,7 +61,7 @@
 <details open>
 <summary>5. Sastanak</summary>
 
-- Datum: 8. studeni 2025.
+- Datum: 8. studenog 2025.
 - Prisustvovali: V. Čuić, M. Golub, A. Zulim, M. Dorčić, V. Grančić, M. Kesar
 - Teme sastanka: 
     - Provjeravanje specifikacija zahtjeva sustava 
@@ -93,7 +93,7 @@
 <details open>
 <summary>6. Sastanak</summary>
 
-- Datum: 9. studeni 2025.
+- Datum: 9. studenog 2025.
 - Prisustvovali: M. Kesar, V. Čuić
 - Teme sastanka: 
     - Ispunjavanje 4. poglavlja 
@@ -103,7 +103,7 @@
 <details open>
 <summary>7. Sastanak</summary>
 
-- Datum: 15. prosinac 2025.
+- Datum: 15. prosinca 2025.
 - Prisustvovali: V. Čuić, M. Golub, A. Zulim, M. Kesar, M. Dorčić
 - Teme sastanka: 
     - Podjela uloga za drugi rok
@@ -143,7 +143,7 @@
 <details open>
 <summary>8. Sastanak</summary>
 
-- Datum: 5. siječanj 2026.
+- Datum: 5. siječnja 2026.
 - Prisustvovali: V. Čuić, M. Golub, A. Zulim, M. Kesar, M. Dorčić, V. Grančić
 - Teme sastanka: 
     - interna prezentacija trenutne implementacije
@@ -729,6 +729,8 @@ gantt
         Obrasci uporabe : 06-11-2025, 4d
         Login - popravljanje bugova : 10-11-2025, 1d
         Dijagram razreda za backend : 13-11-2025, 2d
+        Čišćenje koda u backendu: 10-12-2025, 1d
+        Dijagrami stanja: 04-01-2026, 2d
 
     section Tin Karalić
 
@@ -796,6 +798,8 @@ gantt
   - Osnovna struktura backenda `6h`
   - Login bugovi, CORS error `4h`
   - Dijagram razreda backenda `4h`
+  - Čišćenje koda u backendu `4h`
+  - Dijagrami stanja `6h`
 - **Tin Karalić**
   - Prvi sastanak `2h`
 - **Marko Dorčić**
