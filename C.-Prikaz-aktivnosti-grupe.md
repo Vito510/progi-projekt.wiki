@@ -251,6 +251,7 @@ gantt
         5. Sastanak : milestone, 08-11-2025, 0d
         6. Sastanak : milestone, 09-11-2025, 0d
         7. Sastanak : milestone, 15-12-2025, 0d
+        8. Sastanak : milestone, 05-01-2026, 0d
 
     section Labosi
         1. Labos : milestone, 07-10-2025, 0d
@@ -690,6 +691,7 @@ gantt
         5. Sastanak : milestone, 08-11-2025, 0d
         6. Sastanak : milestone, 09-11-2025, 0d
         7. Sastanak : milestone, 15-12-2025, 0d
+        8. Sastanak : milestone, 05-01-2026, 0d
 
     section Vito Čuić
         Uspostavljanje GitHuba : 06-10-2025, 1d
