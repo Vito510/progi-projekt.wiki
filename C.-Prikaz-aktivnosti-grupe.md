@@ -702,6 +702,7 @@ gantt
         Opis arhitekture : 10-11-2025, 1d
         Deployment : 09-11-2025, 3d
         Registracija : 13-11-2025, 1d
+        Implementacija testova: 11-01-2026, 2d
 
     section Martin Golub
         Demo 3D prikaza : 01-10-2025, 5d
@@ -766,7 +767,9 @@ gantt
   - Četvrti sastanak - UML dijagrami`3h`
   - Peti sastanak `3h`
   - Šesti sastanak `4h`
-  - `[ažurirati]`
+  - Deployment `6h`
+  - Arhitektura sustava `6h`
+  - Implementacija testova `6h`
 - **Martin Golub**
   - Temeljni algoritam za 3D prikaz `8h`
   - Obrada podataka o reljefu `10h`
@@ -820,7 +823,7 @@ gantt
   - Peti sastanak `3h`
   - Šesti sastanak `4h`
   - Popravljanje i dovršavanje 2D karte `4h`
-  - Arhitektura sustava `2h`
+  - Arhitektura sustava `6h`
   </details>
 
 # Dijagram pregleda promjena
