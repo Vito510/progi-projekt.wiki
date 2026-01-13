@@ -139,7 +139,9 @@
         - Uređivanje whiteliste staze - `zulim kesar`
         - Link za dijeljenje staze - `karalic`
         - Sortiranje staza profila - `karalic`
+    - (popis uloga opisuje dogovor na 7. sastanku, moguće je da su bile naknadne izmjene)
 </details>
+
 <details open>
 <summary>8. Sastanak</summary>
 
@@ -150,11 +152,22 @@
     - dogovor o daljnjoj implementaciji
 </details>
 
+<details open>
+<summary>9. Sastanak</summary>
+
+- Datum: 13. siječnja 2026.
+- Prisustvovali: M. Golub, A. Zulim, M. Kesar, M. Dorčić, V. Čuić
+- Teme sastanka: 
+    - debuganje 3D prikaza
+    - dogovaranje o formatu backend ruta
+    - podijela uloga za popravljanje grešaka
+</details>
+
 </details>
 
 # Plan rada
 
-<details open>
+<details>
 <summary>
 
 ## Kanban dijagram
@@ -180,26 +193,26 @@ kanban
         Graphics quality @{assigned: 'Golub'}
         Uređivanje točaka @{assigned: 'Golub'}
         Renderanje staza @{assigned: 'Golub'}
-    Trenutno se radi
-        Wiki 4. poglavlje v2 @{assigned: 'Zulim,Karalić'}
         Postavljanje točaka @{assigned: 'Golub'}
         Bolji stil karte @{assigned: 'Golub'}
-        Ažuriranje dij. razreda @{assigned: 'Golub, Zulim'}
-    Treba početi raditi
+        Pretraživanje profila @{assigned: 'Grančić'}
+        Postavljanje vidljivosti staze @{assigned: 'Golub, Kesar'}
+        Uređivanje whiteliste staze @{assigned: 'Golub, Kesar'}
+    Trenutno se radi
+        Wiki 4. poglavlje v2 @{assigned: 'Zulim,Karalić'}
         Wiki 5. poglavlje @{assigned: 'Kesar, Dorčić'}
-        Wiki 6. poglavlje @{assigned: 'Čuić'}
-        Statistike staze @{assigned: 'Kesar'}
-        Uloga administratora @{assigned: 'Grančić'}
         Preimenovanje profila @{assigned: 'Dorčić'}
         Brisanje profila @{assigned: 'Dorčić'}
-        Pretraživanje profila @{assigned: 'Grančić'}
         Spremanje staze @{assigned: 'Zulim, Kesar'}
         Učitavanje staze @{assigned: 'Zulim, Kesar'}
         Dohvat najboljih staza @{assigned: 'Dorčić'}
         Dohvat staza profila @{assigned: 'Dorčić'}
+    Treba početi raditi
+        Ažuriranje dij. razreda @{assigned: 'Golub, Zulim'}
+        Wiki 6. poglavlje @{assigned: 'Čuić'}
+        Statistike staze @{assigned: 'Kesar'}
+        Uloga administratora @{assigned: 'Dorčić'}
         Ocjenjivanje staze zvjezdicom @{assigned: 'Zulim, Kesar'}
-        Postavljanje vidljivosti staze @{assigned: 'Zulim, Kesar'}
-        Uređivanje whiteliste staze @{assigned: 'Zulim, Kesar'}
         Link za dijeljenje staze @{assigned: 'Karalić'}
         Sortiranje staze profila @{assigned: 'Karalić'}
     Ne treba još početi
@@ -213,7 +226,7 @@ kanban
 
 </details>
 
-<details open>
+<details>
 <summary>
 
 ## Gantt dijagram rasporeda
@@ -252,6 +265,7 @@ gantt
         6. Sastanak : milestone, 09-11-2025, 0d
         7. Sastanak : milestone, 15-12-2025, 0d
         8. Sastanak : milestone, 05-01-2026, 0d
+        9. Sastanak : milestone, 13-01-2026, 0d
 
     section Labosi
         1. Labos : milestone, 07-10-2025, 0d
@@ -262,7 +276,7 @@ gantt
 
 </details>
 
-<details open>
+<details>
 <summary>
 
 ## Podijela uloga
@@ -576,7 +590,7 @@ gantt
     </tr>
     <tr>
         <td>Admin uloga</td>
-        <td>Grančić</td>
+        <td>Dorčić</td>
         <td><kbd>Nije početo</kbd></td>
     </tr>
     <tr>
@@ -614,13 +628,13 @@ gantt
     </tr>
     <tr>
         <td>Postavljanje vidljivosti staze</td>
-        <td>Zulim, Kesar</td>
-        <td><kbd>Nije početo</kbd></td>
+        <td>Golub, Kesar</td>
+        <td><kbd>Dovršeno</kbd></td>
     </tr>
     <tr>
         <td>Uređivanje whiteliste staze</td>
-        <td>Zulim, Kesar</td>
-        <td><kbd>Nije početo</kbd></td>
+        <td>Golub, Kesar</td>
+        <td><kbd>Dovršeno</kbd></td>
     </tr>
     <tr>
         <td>Link za dijeljenje staze</td>
@@ -664,7 +678,7 @@ gantt
 
 # Tablica aktivnosti
 
-<details open>
+<details>
 <summary>
 
 ## Gantt dijagram aktivnosti grupe
@@ -692,6 +706,7 @@ gantt
         6. Sastanak : milestone, 09-11-2025, 0d
         7. Sastanak : milestone, 15-12-2025, 0d
         8. Sastanak : milestone, 05-01-2026, 0d
+        9. Sastanak : milestone, 13-01-2026, 0d
 
     section Vito Čuić
         Uspostavljanje GitHuba : 06-10-2025, 1d
@@ -722,6 +737,8 @@ gantt
         Stranica za uređivanje staze : 18-12-2025, 5d
         Razvrstavanje koda u klase : 23-12-2025, 3d
         Prikazivanje staze na terenu : 26-12-2025, 4d
+        Postavljanje točaka staze : 05-01-2026, 4d
+        Popravljanje grešaka : 09-01-2026, 2d 
 
     section Antonio Zulim
         Opis projekta : 21-10-2025, 1d
@@ -791,6 +808,8 @@ gantt
   - Stranica za uređivanje staze `17h`
   - Razvrstavanje koda u klase `8h`
   - Prikazivanje staze na terenu `12h`
+  - Postavljanje točaka staze `7h`
+  - Popravljanje grešaka `3h`
 - **Antonio Zulim**
   - Prvi sastanak `2h`
   - Drugi sastanak `2h`

@@ -45,3 +45,4 @@
 | 0.42 | Napravljeni dijagrami stanja | Antonio Zulim | 5.1.2026 |
 | 0.43 | Dodavanje opisa za dijagram razmještaja | Marko Dorčić | 12.1.2026 |
 | 0.44 | Dodavanje dokumentacije ispitivanja | Vito Čuić | 12.1.2026 |
+| 0.45 | Brisanje dokumentacije o starom kodu | Martin Golub | 13.1.2026 |
