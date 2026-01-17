@@ -854,6 +854,20 @@ gantt
 
 # Kjučni izazovi i rješenja
 
+U početku je trebalo uskalditi strukturu API odgovora s očekivanjem React aplikacije zbog čega je dolazilo do promjena u zahtjevima.
+
+Promjene zahtjeva 
+Tijekom rada aplikacije s vremenom je došlo do manjih promjena funkcionalnosti što je zahtijevalo promejne u bazi podataka i u kodu. 
+
+Organizacija rada i verzioniranje
+Kod rada u timu bilo je izazovno uskladiti rad na istoj funkcionalnosti, izbjeći konflikte i održati uredan Git workflow.
+
+Rješenja i naučene lekcije:
+Uvedeno je češće testiranje API endpointa pomoću Postmana, što je omogućilo brže otkrivanje problema prije povezivanja s frontend dijelom.
+
+Dogovorena je jasnija struktura podataka i komunikacije između slojeva (DTO objekti, validacija ulaza i konzistentni response formati).
+
+Dogovarani su čeći sastanci i jasnija komunikacija unutar članova tima posebno onih koji rade na istom dijelu aplikacije.
 > Zaključno
 >
 > Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
