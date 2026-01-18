@@ -209,9 +209,9 @@ kanban
         Dohvat najboljih staza @{assigned: 'Dorčić'}
         Dohvat staza profila @{assigned: 'Dorčić'}
         Wiki 7. poglavlje @{assigned: 'Grančić'}
+        Statistike staze @{assigned: 'Kesar'}
     Treba početi raditi
         Ažuriranje dij. razreda @{assigned: 'Golub, Zulim'}
-        Statistike staze @{assigned: 'Kesar'}
         Uloga administratora @{assigned: 'Dorčić'}
         Ocjenjivanje staze zvjezdicom @{assigned: 'Zulim, Kesar'}
         Link za dijeljenje staze @{assigned: 'Grančić'}
@@ -772,6 +772,7 @@ gantt
         Opis arhitekture : 10-11-2025, 4d
         Uređivanje whiteliste : 12-01-2026, 1d
         Uređivanje vidljivosti : 12-01-2026, 1d
+        Statistika: 17-01-2026, 2d
 ```
 
 </details>
@@ -849,6 +850,7 @@ gantt
   - Šesti sastanak `4h`
   - Popravljanje i dovršavanje 2D karte `4h`
   - Arhitektura sustava `6h`
+  - Frontend buttoni i statistika `7h`
   </details>
 
 # Dijagram pregleda promjena
