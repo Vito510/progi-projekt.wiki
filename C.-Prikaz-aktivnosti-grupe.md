@@ -749,6 +749,7 @@ gantt
         Dijagram razreda za backend : 13-11-2025, 2d
         Čišćenje koda u backendu: 10-12-2025, 1d
         Dijagrami stanja: 04-01-2026, 2d
+        Backend za staze (REST): 08-01-2026, 12d
         Reorganizacija backenda : 16-01-2026, 2d
 
     section Tin Karalić
@@ -829,6 +830,8 @@ gantt
   - Dijagram razreda backenda `4h`
   - Čišćenje koda u backendu `4h`
   - Dijagrami stanja `6h`
+  - Backend za staze (REST) `25h`
+  - Reorganizacija backenda `5h`
 - **Tin Karalić**
   - Prvi sastanak `2h`
 - **Marko Dorčić**
