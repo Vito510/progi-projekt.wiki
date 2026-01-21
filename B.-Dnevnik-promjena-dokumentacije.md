@@ -49,3 +49,4 @@
 | 0.46 | Popunjavanje aktivnosti za članove grupe | Martin Golub | 17.1.2026 |
 | 0.47 | Ažuriranje informacija o bazi | Marko Dorčić | 18.1.2026 |
 | 0.48 | Dopuna prikaza aktivnosti grupe | Antonio Zulim | 20.1.2026 |
+| 0.49 | Ažuriranje slika er dijagrama i relacijske sheme | Antonio Zulim | 21.1.2026 |
