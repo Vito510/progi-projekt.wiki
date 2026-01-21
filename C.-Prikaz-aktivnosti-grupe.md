@@ -865,25 +865,27 @@ gantt
 
 # Kjučni izazovi i rješenja
 
-U početku je trebalo uskalditi strukturu API odgovora s očekivanjem React aplikacije zbog čega je dolazilo do promjena u zahtjevima.
+U početku projekta bilo je potrebno uskladiti strukturu API odgovora s očekivanjima React aplikacije, zbog čega je povremeno dolazilo do promjena u zahtjevima.
 
-Promjene zahtjeva 
-Tijekom rada aplikacije s vremenom je došlo do manjih promjena funkcionalnosti što je zahtijevalo promejne u bazi podataka i u kodu. 
+### Promjene zahtjeva 
 
-Organizacija rada i verzioniranje
-Kod rada u timu bilo je izazovno uskladiti rad na istoj funkcionalnosti, izbjeći konflikte i održati uredan Git workflow.
+Tijekom razvoja aplikacije došlo je do manjih promjena funkcionalnosti, što je zahtijevalo prilagodbe u bazi podataka i izmjene u kodu.
 
-Rješenja i naučene lekcije:
-Uvedeno je češće testiranje API endpointa pomoću Postmana, što je omogućilo brže otkrivanje problema prije povezivanja s frontend dijelom.
+### Organizacija rada i verzioniranje
 
+Rad u timu donio je izazove u usklađivanju razvoja iste funkcionalnosti, izbjegavanju konflikata te održavanju urednog i konzistentnog Git workflowa.
+
+### Rješenja i naučene lekcije:
+
+Kako bi se problemi otkrili što ranije, uvedeno je češće testiranje API endpointa pomoću Postmana, što je omogućilo brže uočavanje grešaka prije povezivanja s frontend dijelom.
+
+Također, dogovorena je jasnija struktura podataka i komunikacije između slojeva aplikacije, uključujući korištenje DTO objekata, validaciju ulaza te konzistentne formate odgovora.
+
+U svrhu bolje koordinacije, održavali su se češći sastanci i poticala se jasnija komunikacija među članovima tima, posebno onima koji su radili na istim dijelovima sustava.
+
+Kao rezultat, tim je stekao vrijedno iskustvo u povezivanju frontenda i backenda, timskom radu i organizaciji projekta, te je naučeno koliko su važni kontinuirano testiranje, jasna podjela zadataka i kvalitetna komunikacija tijekom razvoja.
 Dogovorena je jasnija struktura podataka i komunikacije između slojeva (DTO objekti, validacija ulaza i konzistentni response formati).
 
 Dogovarani su češći sastanci i jasnija komunikacija unutar članova tima posebno onih koji rade na istom dijelu aplikacije.
 
 Kao rezultat, tim je stekao vrijedno iskustvo u povezivanju frontenda i backenda, timskom radu i organizaciji projekta, te naučio koliko je važno kontinuirano testiranje, jasna podjela zadataka i dobra komunikacija tijekom razvoja.
-> Zaključno
->
-> Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
->
-> Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
-
