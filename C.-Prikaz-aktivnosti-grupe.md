@@ -867,13 +867,16 @@ gantt
 
 U početku projekta bilo je potrebno uskladiti strukturu API odgovora s očekivanjima React aplikacije, zbog čega je povremeno dolazilo do promjena u zahtjevima.
 
-Promjene zahtjeva 
+###Promjene zahtjeva 
+
 Tijekom razvoja aplikacije došlo je do manjih promjena funkcionalnosti, što je zahtijevalo prilagodbe u bazi podataka i izmjene u kodu.
 
-Organizacija rada i verzioniranje
+###Organizacija rada i verzioniranje
+
 Rad u timu donio je izazove u usklađivanju razvoja iste funkcionalnosti, izbjegavanju konflikata te održavanju urednog i konzistentnog Git workflowa.
 
-Rješenja i naučene lekcije:
+###Rješenja i naučene lekcije:
+
 Kako bi se problemi otkrili što ranije, uvedeno je češće testiranje API endpointa pomoću Postmana, što je omogućilo brže uočavanje grešaka prije povezivanja s frontend dijelom.
 
 Također, dogovorena je jasnija struktura podataka i komunikacije između slojeva aplikacije, uključujući korištenje DTO objekata, validaciju ulaza te konzistentne formate odgovora.
