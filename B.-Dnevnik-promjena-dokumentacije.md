@@ -47,4 +47,8 @@
 | 0.44 | Dodavanje dokumentacije ispitivanja | Vito Čuić | 12.1.2026 |
 | 0.45 | Brisanje dokumentacije o starom kodu | Martin Golub | 13.1.2026 |
 | 0.46 | Popunjavanje aktivnosti za članove grupe | Martin Golub | 17.1.2026 |
-| 0.47 | Evidencija 10. sastanka | Martin Golub | 22.1.2026 |
+| 0.47 | Ažuriranje informacija o bazi | Marko Dorčić | 18.1.2026 |
+| 0.48 | Dopuna prikaza aktivnosti grupe | Antonio Zulim | 20.1.2026 |
+| 0.49 | Ažuriranje slika er dijagrama i relacijske sheme | Antonio Zulim | 21.1.2026 |
+| 0.50 | Popunjavanje poglavlja Zaključak i budući rad | Marko Dorčić | 22.1.2026 |
+| 0.51 | Evidencija 10. sastanka | Martin Golub | 22.1.2026 |
