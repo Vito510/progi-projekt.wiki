@@ -47,3 +47,4 @@
 | 0.44 | Dodavanje dokumentacije ispitivanja | Vito Čuić | 12.1.2026 |
 | 0.45 | Brisanje dokumentacije o starom kodu | Martin Golub | 13.1.2026 |
 | 0.46 | Popunjavanje aktivnosti za članove grupe | Martin Golub | 17.1.2026 |
+| 0.47 | Evidencija 10. sastanka | Martin Golub | 22.1.2026 |

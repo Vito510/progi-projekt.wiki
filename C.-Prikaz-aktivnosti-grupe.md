@@ -163,6 +163,18 @@
     - podijela uloga za popravljanje grešaka
 </details>
 
+<details open>
+<summary>10. Sastanak</summary>
+
+- Datum: 22. siječnja 2026.
+- Prisustvovali: M. Golub, A. Zulim, M. Kesar, M. Dorčić, V. Čuić
+- Teme sastanka: 
+    - pronalaženje grešaka
+    - traženje rubnih slučajeva u logici
+    - popravljanje brisanja profile
+    - testiranje
+</details>
+
 </details>
 
 # Plan rada
@@ -199,27 +211,27 @@ kanban
         Postavljanje vidljivosti staze @{assigned: 'Golub, Kesar'}
         Uređivanje whiteliste staze @{assigned: 'Golub, Kesar'}
         Wiki 6. poglavlje @{assigned: 'Čuić'}
+        Brisanje profila @{assigned: 'Dorčić'}
+        Dohvat najboljih staza @{assigned: 'Dorčić'}
+        Ažuriranje dij. baze @{assigned: 'Dorčić'}
+        Statistike staze @{assigned: 'Kesar'}
+        Link za dijeljenje staze @{assigned: 'Grančić'}
+        Wiki kljucni izazovi @{assigned: 'Grančić'}
+        Sortiranje staze profila @{assigned: 'Grančić'}
     Trenutno se radi
         Wiki 4. poglavlje v2 @{assigned: 'Zulim,Grančić'}
         Wiki 5. poglavlje @{assigned: 'Kesar, Dorčić'}
         Preimenovanje profila @{assigned: 'Dorčić'}
-        Brisanje profila @{assigned: 'Dorčić'}
         Spremanje staze @{assigned: 'Zulim, Kesar'}
         Učitavanje staze @{assigned: 'Zulim, Kesar'}
-        Dohvat najboljih staza @{assigned: 'Dorčić'}
         Dohvat staza profila @{assigned: 'Dorčić'}
         Wiki 7. poglavlje @{assigned: 'Grančić'}
-    Treba početi raditi
         Ažuriranje dij. razreda @{assigned: 'Golub, Zulim'}
-        Statistike staze @{assigned: 'Kesar'}
         Uloga administratora @{assigned: 'Dorčić'}
         Ocjenjivanje staze zvjezdicom @{assigned: 'Zulim, Kesar'}
-        Link za dijeljenje staze @{assigned: 'Grančić'}
-        Sortiranje staze profila @{assigned: 'Grančić'}
+    Treba početi raditi
         Wiki 8. poglavlje @{assigned: 'Čuić'}
         Wiki 9. poglavlje @{assigned: 'Dorčić'}
-        Wiki kljucni izazovi @{assigned: 'Grančić'}
-        Ažuriranje dij. baze @{assigned: 'Dorčić'}
         Prezentacija
     Ne treba još početi
 ```
@@ -254,7 +266,7 @@ gantt
         Dovršetak implementacije i projektne dokumentacije. Puštanje završne inačice na javni poslužitelj.      : t12, after t11, 7d
         Drugo bodovanje projekta i usmeno ispitivanje                                                           : t13, after t12, 7d
         Završni ispiti                                                                                          : tz, 02-02-2026, 14d
-        Rok predaje projekta i prezentacije                                                                     : vert, 21-01-2026, 0d
+        Rok predaje projekta                                                                                    : vert, 23-01-2026, 0d
 
     section Sastanci
         1. Sastanak : milestone, 18-10-2025, 0d
@@ -266,6 +278,7 @@ gantt
         7. Sastanak : milestone, 15-12-2025, 0d
         8. Sastanak : milestone, 05-01-2026, 0d
         9. Sastanak : milestone, 13-01-2026, 0d
+        10. Sastanak : milestone, 22-01-2026, 0d
 
     section Labosi
         1. Labos : milestone, 07-10-2025, 0d
@@ -695,7 +708,7 @@ gantt
         Početak semestra                        : milestone, 29-09-2025, 0d
         Međuispiti                              : 17-11-2025, 21d
         Završni ispiti                          : 02-02-2026, 14d
-        Rok predaje projekta i prezentacije     : vert, 21-01-2026, 0d
+        Rok predaje projekta                    : vert, 23-01-2026, 0d
 
     section Sastanci
         1. Sastanak : milestone, 18-10-2025, 0d
@@ -707,6 +720,7 @@ gantt
         7. Sastanak : milestone, 15-12-2025, 0d
         8. Sastanak : milestone, 05-01-2026, 0d
         9. Sastanak : milestone, 13-01-2026, 0d
+        10. Sastanak : milestone, 22-01-2026, 0d
 
     section Vito Čuić
         Uspostavljanje GitHuba : 06-10-2025, 1d
@@ -738,7 +752,8 @@ gantt
         Razvrstavanje koda u klase : 23-12-2025, 3d
         Prikazivanje staze na terenu : 26-12-2025, 4d
         Postavljanje točaka staze : 05-01-2026, 4d
-        Popravljanje grešaka : 09-01-2026, 2d 
+        Popravljanje grešaka : 09-01-2026, 9d
+        Novi sustav postaljanja točaka : 18-01-2026, 4d 
 
     section Antonio Zulim
         Opis projekta : 21-10-2025, 1d
@@ -764,6 +779,7 @@ gantt
         Login backend i frontend : 07-11-2025, 4d
         Preraživanje profila : 06-01-2026, 1d
 
+
     section Matheo Kesar
         Opis projekta : 21-10-2025, 1d
         Nefunkcijski zahtjevi i dionici : 25-10-2025, 1d
@@ -772,6 +788,7 @@ gantt
         Opis arhitekture : 10-11-2025, 4d
         Uređivanje whiteliste : 12-01-2026, 1d
         Uređivanje vidljivosti : 12-01-2026, 1d
+        Statistika staze : 18-01-2026, 2d
 ```
 
 </details>
@@ -815,7 +832,8 @@ gantt
   - Razvrstavanje koda u klase `8h`
   - Prikazivanje staze na terenu `12h`
   - Postavljanje točaka staze `7h`
-  - Popravljanje grešaka `3h`
+  - Popravljanje grešaka `10h`
+  - Novi sustav postavljanja točaka `8h`
 - **Antonio Zulim**
   - Prvi sastanak `2h`
   - Drugi sastanak `2h`
