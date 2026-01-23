@@ -772,8 +772,13 @@ gantt
     section Marko Dorčić
         Baza podataka : 09-11-2025, 1d
         Baza podataka (dokumentacija) : 10-11-2025, 1d
-        Uređivanje i brisanje profila : 04-01-2026, 2d
+        Uređivanje i brisanje profila : 04-01-2026, 5d
+        Dijagram razmještaja : 11-01-2026, 1d
         Dohvat najboljih staza : 12-01-2026, 2d
+        Dohvat staza profila : 16-01-2026, 5d
+        Uređivanje baze podataka : 18-01-2026, 1d
+        Admin uloga : 21-01-2026, 2d
+        Zaključak i budući rad : 21-01-2026, 1d
 
     section Vinko Grančić
         Login stranica : 04-11-2025, 1d
@@ -854,8 +859,15 @@ gantt
 - **Marko Dorčić**
   - Prvi sastanak `2h`
   - Drugi sastanak `2h`
+  - Izrada baze podataka te njezine dokumentacije `4h`
   - Peti sastanak `3h`
-  - `[ažurirati]`
+  - Preimenovanje profila `4h`
+  - Brisanje profila `2h`
+  - Dohvat najboljih staza `2h`
+  - Dohvat staza profila `5h`
+  - Admin uloga `5h`
+  - Dijagram razmještaja `2h`
+  - Zaključak i budući rad `2h`
 - **Vinko Grančić**
   - Prvi sastanak `2h`
   - Peti sastanak `3h`
