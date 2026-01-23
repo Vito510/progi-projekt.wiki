@@ -795,6 +795,8 @@ gantt
         Uređivanje whiteliste : 12-01-2026, 1d
         Uređivanje vidljivosti : 12-01-2026, 1d
         Statistika: 17-01-2026, 2d
+        Debugganje i implementacija: 19-01-2026, 3d
+        Dijagram komponenti: 23-01-2026, 1d
 ```
 
 </details>
@@ -883,6 +885,8 @@ gantt
   - Popravljanje i dovršavanje 2D karte `4h`
   - Arhitektura sustava `6h`
   - Frontend buttoni i statistika `7h`
+  - Razna debugganja i implementacije `10h`
+  - Dijagram komponenti `3h`
   </details>
 
 # Dijagram pregleda promjena
