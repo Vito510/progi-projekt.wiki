@@ -791,7 +791,11 @@ gantt
         Login stranica : 04-11-2025, 1d
         Login backend i frontend : 07-11-2025, 4d
         Preraživanje profila : 06-01-2026, 1d
-
+        Dijagram aktivnosti : 22-01-2026, 2d
+        Sortiranje staza profila : 20-01-2026, 2d
+        Tehnologija za implementaciju aplikacije : 19-01-2026, 1d
+        Sortiranje staze profila : 18-01-2026, 3d
+        Link za dijeljenje staze : 15-01-2026, 4d
 
     section Matheo Kesar
         Opis projekta : 21-10-2025, 1d
