@@ -915,10 +915,9 @@ gantt
 
 # Dijagram pregleda promjena
 
-> Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju
-> projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami
-> za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom
-> na stavku Contributors.
+![opis](images/a.png)
+
+![opis](images/b.png)
 
 # Kjučni izazovi i rješenja
 

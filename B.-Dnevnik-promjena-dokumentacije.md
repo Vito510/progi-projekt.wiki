@@ -64,3 +64,4 @@
 | 0.61 | Uređivanje aktivnosti grupe | Marko Dorčić | 23.1.2026 |
 | 0.62 | Ažuriranje tablice uloga | Martin Golub | 23.1.2026 |
 | 0.63 | Sve osim dijagrama promjena datoteka | Antonio Zulim | 23.1.2026 |
+| 1.0 | Finalna verzija | Antonio Zulim | 23.1.2026 |
