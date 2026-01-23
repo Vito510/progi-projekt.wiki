@@ -453,6 +453,13 @@ gantt
         <td>Dorčić</td>
         <td><kbd>Dovršeno</kbd></td>
     </tr>
+  <tr>
+        <td>Ključni izazovi i riješenja</td>
+        <td>-</td>
+        <td><code>23.1.2025.</code></td>
+        <td>Grančić</td>
+        <td><kbd>Dovršeno</kbd></td>
+    </tr>
     <tr>
         <td rowspan=5>Prikaz aktivnosti grupe</td>
         <td>Dnevnik sastajanja</td>
