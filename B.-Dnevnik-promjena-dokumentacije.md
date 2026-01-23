@@ -32,26 +32,34 @@
 | 0.29 | Dodavanje na dijagram razreda | Martin Golub | 12.11.2025 |
 | 0.30 | Popunjavanje 4. poglavlja | Matheo Kesar | 13.11.2025 |
 | 0.31 | Dijagram razreda backenda | Antonio Zulim | 14.11.2025 |
-| 0.32 | Formatiranje teksta za 4. poglavlje | Martin Golub | 14.11.2025 |
-| 0.33 | Ažuriranje aktivnosti grupe | Martin Golub | 14.11.2025 |
-| 0.34 | Prepravljanje 4. poglavlja | Matheo Kesar | 14.11.2025 |
-| 0.35 | Dovršavanje dijagrama razreda | Antonio Zulim | 14.11.2025 |
-| 0.36 | Upis 7. sastanka | Martin Golub | 15.12.2025 |
-| 0.37 | Ažuriranje tablice uloga | Martin Golub | 16.12.2025 |
-| 0.38 | Dodavanje uloge za brisanje staza | Martin Golub | 16.12.2025 |
-| 0.39 | Ažuriranje aktivnosti | Martin Golub | 22.12.2025 |
-| 0.40 | Novi dijagram razreda frontenda | Martin Golub | 29.12.2025 |
-| 0.41 | Zapis 8. sastanka | Martin Golub | 5.1.2026 |
-| 0.42 | Napravljeni dijagrami stanja | Antonio Zulim | 5.1.2026 |
-| 0.43 | Dodavanje opisa za dijagram razmještaja | Marko Dorčić | 12.1.2026 |
-| 0.44 | Dodavanje dokumentacije ispitivanja | Vito Čuić | 12.1.2026 |
-| 0.45 | Brisanje dokumentacije o starom kodu | Martin Golub | 13.1.2026 |
-| 0.46 | Popunjavanje aktivnosti za članove grupe | Martin Golub | 17.1.2026 |
-| 0.47 | Ažuriranje informacija o bazi | Marko Dorčić | 18.1.2026 |
-| 0.48 | Dopuna prikaza aktivnosti grupe | Antonio Zulim | 20.1.2026 |
-| 0.49 | Ažuriranje slika er dijagrama i relacijske sheme | Antonio Zulim | 21.1.2026 |
-| 0.50 | Popunjavanje poglavlja Zaključak i budući rad | Marko Dorčić | 22.1.2026 |
-| 0.51 | Evidencija 10. sastanka | Martin Golub | 22.1.2026 |
-| 0.52 | Upute za puštanje u pogon | Vito Čuić | 23.1.2026 |
-| 0.53 | Uređivanje aktivnosti grupe | Marko Dorčić | 23.1.2026 |
-| 0.54 | Ažuriranje tablice uloga | Martin Golub | 23.1.2026 |
+| 0.32 | Frontend prijava i registracija | Vinko Grančić| 14.11.2025 |
+| 0.33 | Formatiranje teksta za 4. poglavlje | Martin Golub | 14.11.2025 |
+| 0.34 | Ažuriranje aktivnosti grupe | Martin Golub | 14.11.2025 |
+| 0.35 | Prepravljanje 4. poglavlja | Matheo Kesar | 14.11.2025 |
+| 0.36 | Dovršavanje dijagrama razreda | Antonio Zulim | 14.11.2025 |
+| 0.37 | Upis 7. sastanka | Martin Golub | 15.12.2025 |
+| 0.38 | Ažuriranje tablice uloga | Martin Golub | 16.12.2025 |
+| 0.39 | Dodavanje uloge za brisanje staza | Martin Golub | 16.12.2025 |
+| 0.40 | Ažuriranje aktivnosti | Martin Golub | 22.12.2025 |
+| 0.41 | Novi dijagram razreda frontenda | Martin Golub | 29.12.2025 |
+| 0.42 | Zapis 8. sastanka | Martin Golub | 5.1.2026 |
+| 0.43 | Napravljeni dijagrami stanja | Antonio Zulim | 5.1.2026 |
+| 0.44 | Ključni izazovi i riješenja | Vinko Grančić | 7.1.2026. |
+| 0.45 | Dodavanje opisa za dijagram razmještaja | Marko Dorčić | 12.1.2026 |
+| 0.46 | Dodavanje dokumentacije ispitivanja | Vito Čuić | 12.1.2026 |
+| 0.47 | Brisanje dokumentacije o starom kodu | Martin Golub | 13.1.2026 |
+| 0.48 | Popunjavanje aktivnosti za članove grupe | Martin Golub | 17.1.2026 |
+| 0.49 | Link za dijeljenje staza | Vinko Grančić | 17.1.2026 |
+| 0.50| Pretraživanje profila | Vinko Grančić | 18.1.2026 |
+| 0.51 | Ažuriranje informacija o bazi | Marko Dorčić | 18.1.2026 |
+| 0.52 | Dopuna prikaza aktivnosti grupe | Antonio Zulim | 20.1.2026 |
+| 0.53 | Dopuna prikaza aktivnosti grupe | Antonio Zulim | 20.1.2026 |
+| 0.54 | Dopuna prikaza aktivnosti grupe | Antonio Zulim | 20.1.2026 |
+| 0.55 | Sortiranje staza profila | Vinko Grančić | 20.1.2026 |
+| 0.56 | Ažuriranje slika er dijagrama i relacijske sheme | Antonio Zulim | 21.1.2026 |
+| 0.57 | Popunjavanje poglavlja Zaključak i budući rad | Marko Dorčić | 22.1.2026 |
+| 0.58 | Evidencija 10. sastanka | Martin Golub | 22.1.2026 |
+| 0.59 | Upute za puštanje u pogon | Vito Čuić | 23.1.2026 |
+| 0.60| Crtanje dijagrama aktivnosti | Vinko Grančić | 23.1.2026 |
+| 0.61 | Uređivanje aktivnosti grupe | Marko Dorčić | 23.1.2026 |
+| 0.62 | Ažuriranje tablice uloga | Martin Golub | 23.1.2026 |
