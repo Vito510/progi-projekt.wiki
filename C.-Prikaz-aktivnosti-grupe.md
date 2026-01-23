@@ -873,7 +873,14 @@ gantt
 - **Vinko Grančić**
   - Prvi sastanak `2h`
   - Peti sastanak `3h`
-  - `[ažurirati]`
+  - Pretraživanje profila `4h`
+  - Ključni izazovi i riješenja `5h`
+  - Tehnologija za implementaciju aplikacije `5h`
+  -  Dijagram aktivnosti `2h`
+  - Sortiranje staze profila `4h`
+  - Link za dijeljenje staze `4h`
+  - Frontend prijava i registracija `8h`
+
 - **Matheo Kesar**
   - Prvi sastanak `2h`
   - Drugi sastanak `2h`
