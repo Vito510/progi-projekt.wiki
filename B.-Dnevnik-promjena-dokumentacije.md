@@ -54,3 +54,4 @@
 | 0.51 | Evidencija 10. sastanka | Martin Golub | 22.1.2026 |
 | 0.52 | Upute za puštanje u pogon | Vito Čuić | 23.1.2026 |
 | 0.53 | Uređivanje aktivnosti grupe | Marko Dorčić | 23.1.2026 |
+| 0.54 | Ažuriranje tablice uloga | Martin Golub | 23.1.2026 |
