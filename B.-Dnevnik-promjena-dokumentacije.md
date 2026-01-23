@@ -52,3 +52,4 @@
 | 0.49 | Ažuriranje slika er dijagrama i relacijske sheme | Antonio Zulim | 21.1.2026 |
 | 0.50 | Popunjavanje poglavlja Zaključak i budući rad | Marko Dorčić | 22.1.2026 |
 | 0.51 | Evidencija 10. sastanka | Martin Golub | 22.1.2026 |
+| 0.52 | Upute za puštanje u pogon | Vito Čuić | 23.1.2026 |
