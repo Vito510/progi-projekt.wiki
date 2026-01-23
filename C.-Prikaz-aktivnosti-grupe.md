@@ -731,7 +731,8 @@ gantt
         Opis arhitekture : 10-11-2025, 1d
         Deployment : 09-11-2025, 3d
         Registracija : 13-11-2025, 1d
-        Implementacija testova: 09-01-2026, 5d
+        Implementacija testova : 09-01-2026, 15d
+        Bugfixing : 23-01-2026, 1d
 
     section Martin Golub
         Demo 3D prikaza : 01-10-2025, 5d
@@ -764,8 +765,10 @@ gantt
         Dijagram razreda za backend : 13-11-2025, 2d
         Čišćenje koda u backendu: 10-12-2025, 1d
         Dijagrami stanja: 04-01-2026, 2d
-        Backend za staze (REST): 08-01-2026, 12d
+        Backend za staze (REST): 08-01-2026, 13d
         Reorganizacija backenda : 16-01-2026, 2d
+        Popravljanje dokumentacije i bugfixovi : 22-01-2026, 2d
+        Prezentacija : 23-01-2026, 1d
 
     section Tin Karalić
 
@@ -810,7 +813,8 @@ gantt
   - Šesti sastanak `4h`
   - Deployment `6h`
   - Arhitektura sustava `6h`
-  - Implementacija testova `6h`
+  - Implementacija testova `8h`
+  - Bugfixing `5h`
 - **Martin Golub**
   - Temeljni algoritam za 3D prikaz `8h`
   - Obrada podataka o reljefu `10h`
@@ -847,8 +851,10 @@ gantt
   - Dijagram razreda backenda `4h`
   - Čišćenje koda u backendu `4h`
   - Dijagrami stanja `6h`
-  - Backend za staze (REST) `25h`
+  - Backend za staze (REST) `28h`
   - Reorganizacija backenda `5h`
+  - Popravljanje dokumentacije i bugfixovi `10h`
+  - Prezentacija `2h`
 - **Tin Karalić**
   - Prvi sastanak `2h`
 - **Marko Dorčić**
