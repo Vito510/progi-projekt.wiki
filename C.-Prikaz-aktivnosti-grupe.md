@@ -218,7 +218,6 @@ kanban
         Link za dijeljenje staze @{assigned: 'Grančić'}
         Wiki kljucni izazovi @{assigned: 'Grančić'}
         Sortiranje staze profila @{assigned: 'Grančić'}
-    Trenutno se radi
         Wiki 4. poglavlje v2 @{assigned: 'Zulim,Grančić'}
         Wiki 5. poglavlje @{assigned: 'Kesar, Dorčić'}
         Preimenovanje profila @{assigned: 'Dorčić'}
@@ -229,10 +228,11 @@ kanban
         Ažuriranje dij. razreda @{assigned: 'Golub, Zulim'}
         Uloga administratora @{assigned: 'Dorčić'}
         Ocjenjivanje staze zvjezdicom @{assigned: 'Zulim, Kesar'}
-    Treba početi raditi
         Wiki 8. poglavlje @{assigned: 'Čuić'}
         Wiki 9. poglavlje @{assigned: 'Dorčić'}
         Prezentacija
+    Trenutno se radi
+    Treba početi raditi
     Ne treba još početi
 ```
 
@@ -407,13 +407,13 @@ gantt
     <tr>
         <td>Dijagram aktivnosti</td>
         <td>Grančić</td>
-        <td><kbd>Nedovršeno</kbd></td>
+        <td><kbd>Dovršeno</kbd></td>
     </tr>
     <tr>
         <td rowspan=2>5. Arhitektura komponenata i razmještaja</td>
         <td>Dijagram komponenata</td>
         <td>Kesar</td>
-        <td><kbd>Nedovršeno</kbd></td>
+        <td><kbd>Dovršeno</kbd></td>
     </tr>
     <tr>
         <td>Dijagram razmještaja</td>
@@ -437,55 +437,55 @@ gantt
         <td>Korištene tehnologije i alati</td>
         <td><code>11.1.2025.</code></td>
         <td>Grančić</td>
-        <td><kbd>Nedovršeno</kbd></td>
+        <td><kbd>Dovršeno</kbd></td>
     </tr>
     <tr>
         <td>8. Upute za puštanje u pogon</td>
         <td>Opis pristupa aplikciji na javnom poslužitelju</td>
         <td><code>18.1.2025.</code></td>
         <td>Čuić</td>
-        <td><kbd>Nedovršeno</kbd></td>
+        <td><kbd>Dovršeno</kbd></td>
     </tr>
     <tr>
         <td>9. Zaključak i budući rad</td>
         <td>-</td>
         <td><code>23.1.2025.</code></td>
         <td>Dorčić</td>
-        <td><kbd>Nedovršeno</kbd></td>
+        <td><kbd>Dovršeno</kbd></td>
     </tr>
     <tr>
         <td rowspan=5>Prikaz aktivnosti grupe</td>
         <td>Dnevnik sastajanja</td>
         <td rowspan=5><code>23.1.2025.</code></td>
         <td>Golub</td>
-        <td><kbd>Nedovršeno</kbd></td>
+        <td><kbd>Dovršeno</kbd></td>
     </tr>
     <tr>
         <td>Plan rada</td>
         <td>Golub</td>
-        <td><kbd>Nedovršeno</kbd></td>
+        <td><kbd>Dovršeno</kbd></td>
     </tr>
     <tr>
         <td>Tablica aktivnosti</td>
         <td>Golub</td>
-        <td><kbd>Nedovršeno</kbd></td>
+        <td><kbd>Dovršeno</kbd></td>
     </tr>
     <tr>
         <td>Dijagram pregleda promjena</td>
         <td>Golub</td>
-        <td><kbd>Nedovršeno</kbd></td>
+        <td><kbd>Dovršeno</kbd></td>
     </tr>
     <tr>
         <td>Ključni izazovi i rješenja</td>
         <td>Grančić</td>
-        <td><kbd>Nedovršeno</kbd></td>
+        <td><kbd>Dovršeno</kbd></td>
     </tr>
     <tr>
         <td>Prezentacija</td>
         <td>-</td>
         <td><code>23.1.2025.</code></td>
-        <td>???</td>
-        <td><kbd>Nedovršeno</kbd></td>
+        <td>Zulim</td>
+        <td><kbd>Dovršeno</kbd></td>
     </tr>
 </table>
 
@@ -566,7 +566,7 @@ gantt
     <tr>
         <td>Statistike staze</td>
         <td>Kesar</td>
-        <td><kbd>Nedovršeno</kbd></td>
+        <td><kbd>Dovršeno</kbd></td>
     </tr>
     <tr>
         <td rowspan=8>Profil</td>
@@ -594,22 +594,22 @@ gantt
         <td>Preimenovanje profila</td>
         <td rowspan=4><code>23.1.2025.</code></td>
         <td>Dorčić</td>
-        <td><kbd>Nedovršeno</kbd></td>
+        <td><kbd>Dovršeno</kbd></td>
     </tr>
     <tr>
         <td>Brisanje profila</td>
         <td>Dorčić</td>
-        <td><kbd>Nedovršeno</kbd></td>
+        <td><kbd>Dovršeno</kbd></td>
     </tr>
     <tr>
         <td>Admin uloga</td>
         <td>Dorčić</td>
-        <td><kbd>Nedovršeno</kbd></td>
+        <td><kbd>Dovršeno</kbd></td>
     </tr>
     <tr>
         <td>Pretraživanje profila</td>
         <td>Grančić</td>
-        <td><kbd>Nedovršeno</kbd></td>
+        <td><kbd>Dovršeno</kbd></td>
     </tr>
     <tr>
         <td rowspan=11>Staze</td>
@@ -622,22 +622,22 @@ gantt
         <td>Spremanje staze</td>
         <td rowspan=10><code>23.1.2025.</code></td>
         <td>Zulim, Kesar</td>
-        <td><kbd>Nedovršeno</kbd></td>
+        <td><kbd>Dovršeno</kbd></td>
     </tr>
     <tr>
         <td>Učitavanje staza</td>
         <td>Zulim, Kesar</td>
-        <td><kbd>Nedovršeno</kbd></td>
+        <td><kbd>Dovršeno</kbd></td>
     </tr>
     <tr>
         <td>Brisanje staza</td>
         <td>Zulim, Kesar</td>
-        <td><kbd>Nedovršeno</kbd></td>
+        <td><kbd>Dovršeno</kbd></td>
     </tr>
     <tr>
         <td>Ocjenjivanje staze zvjezdicom</td>
         <td>Zulim, Kesar</td>
-        <td><kbd>Nedovršeno</kbd></td>
+        <td><kbd>Dovršeno</kbd></td>
     </tr>
     <tr>
         <td>Postavljanje vidljivosti staze</td>
@@ -652,22 +652,22 @@ gantt
     <tr>
         <td>Link za dijeljenje staze</td>
         <td>Grančić</td>
-        <td><kbd>Nedovršeno</kbd></td>
+        <td><kbd>Dovršeno</kbd></td>
     </tr>
     <tr>
         <td>Dohvat najboljih staza</td>
         <td>Dorčić</td>
-        <td><kbd>Nedovršeno</kbd></td>
+        <td><kbd>Dovršeno</kbd></td>
     </tr>
     <tr>
         <td>Dohvat staza profila</td>
         <td>Dorčić</td>
-        <td><kbd>Nedovršeno</kbd></td>
+        <td><kbd>Dovršeno</kbd></td>
     </tr>
     <tr>
         <td>Sortiranje staza profila </br>(po zvjezdicama i datumu stvaranja)</td>
         <td>Grančić</td>
-        <td><kbd>Nedovršeno</kbd></td>
+        <td><kbd>Dovršeno</kbd></td>
     </tr>
     <tr>
         <td rowspan=2>Deployment</td>
